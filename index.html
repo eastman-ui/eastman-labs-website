@@ -42,6 +42,7 @@
           <li><a href="#lookup">Lookup</a></li>
           <li><a href="#hf">HF</a></li>
           <li><a href="#install">Install</a></li>
+          <li><a href="#releases">Releases</a></li>
           <li><a href="#caveats">Caveats</a></li>
           <li><a href="#about">About</a></li>
         </ul>
@@ -85,7 +86,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="map-heading">Map</h2>
-          <p>Repeaters, GMRS, DMR, Winlink gateways, packet nodes and BBSes, APRS, and airports near you.</p>
+          <p>Repeaters, GMRS, DMR, Winlink gateways, packet nodes and BBSes, APRS, airports, and live aircraft near you.</p>
         </div>
         <div data-tabs aria-label="Map features">
           <section class="tab-panel" id="map-stations">
@@ -96,6 +97,8 @@
                 <li>Search by callsign, town, or frequency, with tune hints.</li>
                 <li>Weather radar from NEXRAD.</li>
                 <li>Airport ATIS, tower, and ground frequencies. AM receive only.</li>
+                <li>Every repeater at a shared spot, listed under "Also at this spot". Missing FM receive tones are called out.</li>
+                <li>Live aircraft from adsb.lol, with altitude, speed, and heading. Not for flying or keeping clear of aircraft.</li>
               </ul>
             </div>
             <div class="carousel bleed" data-carousel>
@@ -323,6 +326,7 @@
             <li>Offline FCC callsign data.</li>
             <li>Contact log with signal reports such as <span class="nowrap">5-5</span>, 599, or <span class="nowrap">-12</span>.</li>
             <li>ADIF export for other logging programs.</li>
+            <li>Contact map showing logged contacts with lines and distances.</li>
             <li>Station data sources, refreshable, and usable offline after download.</li>
           </ul>
         </div>
@@ -446,6 +450,79 @@
       </div>
     </section>
 
+    <section class="band solid" id="releases" aria-labelledby="releases-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="releases-heading">Releases</h2>
+          <p>Ham Companion for Android. Newest first.</p>
+        </div>
+        <ol class="releases">
+          <li>
+            <article class="release" aria-labelledby="release-0-9-71">
+              <header class="release-head">
+                <h3 id="release-0-9-71"><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/tag/v0.9.71">v0.9.71</a></h3>
+                <time datetime="2026-12-29">December 29, 2026</time>
+              </header>
+              <ul class="ticks-list">
+                <li>Station cards list other repeaters at the same location under "Also at this spot".</li>
+                <li>Cards note "receive tone not listed" when HearHam omits an FM repeater's receive tone.</li>
+              </ul>
+            </article>
+          </li>
+          <li>
+            <article class="release" aria-labelledby="release-0-9-70">
+              <header class="release-head">
+                <h3 id="release-0-9-70"><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/tag/v0.9.70">v0.9.70</a></h3>
+                <time datetime="2026-12-29">December 29, 2026</time>
+              </header>
+              <ul class="ticks-list">
+                <li>Live aircraft on the map from adsb.lol, with altitude, speed, heading, and a configurable refresh timer. Not for flying or keeping clear of aircraft.</li>
+                <li>Contact map showing logged contacts with lines and distances.</li>
+                <li>Signal reports such as <span class="nowrap">5-5</span>, 599, and <span class="nowrap">-12</span>. ADIF contact log export.</li>
+                <li>Move to a new phone: settings, contacts, presets, own repeaters, and trips in one file. Passwords and paired radios are left out.</li>
+              </ul>
+            </article>
+          </li>
+          <li>
+            <article class="release" aria-labelledby="release-0-9-69">
+              <header class="release-head">
+                <h3 id="release-0-9-69"><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/tag/v0.9.69">v0.9.69</a></h3>
+                <time datetime="2026-12-29">December 29, 2026</time>
+              </header>
+              <ul class="ticks-list">
+                <li>Winlink drafts stay saved when switching tabs or rotating the phone, with discard confirmation.</li>
+                <li>Readable map labels in Alpine and Sunlight light themes.</li>
+                <li>APRS text converts curly quotes, dashes, and ellipses, and explains unsupported emoji and accents. Rare 60.00-minute position display is fixed.</li>
+                <li>Airport frequencies on the map added to the feature guide.</li>
+              </ul>
+            </article>
+          </li>
+          <li>
+            <article class="release" aria-labelledby="release-0-9-68">
+              <header class="release-head">
+                <h3 id="release-0-9-68"><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/tag/v0.9.68">v0.9.68</a></h3>
+                <time datetime="2026-12-29">December 29, 2026</time>
+              </header>
+              <ul class="ticks-list">
+                <li>Open-source credits and notices for APRS2TAK and PocketPacket (Bub's Garage) and wl2k-go (LA5NTA).</li>
+              </ul>
+            </article>
+          </li>
+          <li>
+            <article class="release" aria-labelledby="release-0-9-67">
+              <header class="release-head">
+                <h3 id="release-0-9-67"><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/tag/v0.9.67">v0.9.67</a></h3>
+                <time datetime="2026-12-28">December 28, 2026</time>
+              </header>
+              <ul class="ticks-list">
+                <li>First public release of Ham Companion for Android: repeater finder, Bluetooth radio programming, APRS, Winlink, packet, and offline maps.</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
     <section class="band" id="caveats" aria-labelledby="caveats-heading">
       <div class="wrap">
         <h2 id="caveats-heading">Caveats</h2>
@@ -463,6 +540,7 @@
             <ul>
               <li>Repeater data comes from public lists and can be old or wrong. Check before you rely on it. <strong>Do not depend on the app in an emergency.</strong></li>
               <li>Callsign, airport, and GMRS data cover the United States.</li>
+              <li>Live aircraft data is from adsb.lol and is not for flying or keeping clear of aircraft.</li>
             </ul>
           </div>
           <div>
@@ -502,6 +580,8 @@
           <li>Map data © OpenStreetMap contributors, OpenFreeMap.</li>
           <li>Radar NEXRAD, Iowa State University (IEM).</li>
           <li>APRS2TAK, PocketPacket, PocketRepeater, and WABI by Bub's Garage (MIT), where used.</li>
+          <li>Live aircraft data from <a href="https://www.adsb.lol/">adsb.lol</a>.</li>
+          <li>wl2k-go by LA5NTA (MIT), for Winlink.</li>
         </ul>
       </section>
     </div>
