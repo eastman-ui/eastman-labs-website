@@ -295,6 +295,16 @@ h2 + .ticks-list { margin-top: 1rem; }
 .steps .step-warn { border-top-color: #c97500; }
 .steps h3 { margin-bottom: 0.4rem; font-size: 1.3rem; }
 
+.ways { display: grid; gap: 2rem 3rem; padding-top: 1.75rem; border-top: 1px solid var(--rule); }
+.ways > div { min-width: 0; }
+.ways h3 { margin-bottom: 0.4rem; font-size: 1.5rem; }
+.ways ol { margin: 1rem 0 1.25rem; padding-left: 1.4rem; max-width: 60ch; }
+.ways li { margin-bottom: 0.6rem; }
+.ways li::marker { font-weight: 700; color: var(--link); }
+.ways code { overflow-wrap: anywhere; font-size: 0.92em; }
+.ways .actions { margin-top: 1rem; }
+.ways .hint { margin-top: 0.6rem; font-size: 0.95rem; color: var(--ink-soft); }
+
 .caveats { display: grid; gap: 2rem 3rem; margin-top: 1.75rem; }
 .caveats ul { list-style: none; }
 .caveats h3 { padding-bottom: 0.6rem; font-size: 1.3rem; }
@@ -360,6 +370,7 @@ html:has(.lightbox[open]) { overflow: hidden; }
   .duo { grid-template-columns: 1fr 1fr; }
   .duo-note { grid-column: 1 / -1; }
   .steps { grid-template-columns: repeat(4, 1fr); }
+  .ways { grid-template-columns: 3fr 2fr; }
   .footer-grid { grid-template-columns: 2fr 1fr 1.3fr; }
   .footer-grid .about { grid-column: auto; }
 }
