@@ -4,418 +4,506 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Eastman Labs | HAM Radio</title>
-  <meta name="description" content="Eastman Labs is the ham radio project brand of Ethan McCowan, KO6QKC, based in San Pedro, CA.">
+  <meta name="description" content="Eastman Labs is the ham radio project brand of Ethan McCowan, KO6QKC, based in San Pedro, CA. Home of Ham Companion, an Android app for US hams.">
+  <meta name="theme-color" content="#0a1730">
+  <link rel="canonical" href="https://eastman-ui.github.io/eastman-labs-website/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Eastman Labs">
+  <meta property="og:title" content="Eastman Labs | HAM Radio">
+  <meta property="og:description" content="Ham Companion for Android: find repeaters, program a radio over Bluetooth, and use APRS, Winlink, and packet from the phone.">
+  <meta property="og:url" content="https://eastman-ui.github.io/eastman-labs-website/">
+  <meta property="og:image" content="https://eastman-ui.github.io/eastman-labs-website/assets/logo/eastman-labs-logo-v7-transparent.png">
+  <meta property="og:image:width" content="1520">
+  <meta property="og:image:height" content="1520">
+  <meta property="og:image:alt" content="Eastman Labs patch: a handheld radio and a compass with a blue east arrow">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
 </head>
 <body>
-  <div class="topo-field" aria-hidden="true"></div>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="topo-field" aria-hidden="true"></div>
 
-  <main id="main" class="wrap">
-    <section class="panel" aria-labelledby="brand-heading">
-      <img class="logo" src="assets/logo/eastman-labs-logo-v7-transparent.png" width="1520" height="1520" alt="Eastman Labs patch: a handheld radio, a compass with a blue east arrow, and the words Eastman Labs">
-      <p class="kicker">Eastman Labs | HAM Radio</p>
-      <h1 id="brand-heading">Built in the lab, tested on the air.</h1>
-      <p class="lede">HAM radio builds, packet, HF, and open-source radio tools.</p>
-    </section>
-
-    <section class="panel" aria-labelledby="about-heading">
-      <h2 id="about-heading">About</h2>
-      <p>I'm Ethan, KO6QKC, based in San Pedro, CA. I build radio apps, mesh/packet nodes, and DIY gear. Currently ham-companion for Android, OpenMANET/ATAK, and HF digital.</p>
-    </section>
-
-    <section class="panel" aria-labelledby="work-heading">
-      <h2 id="work-heading">Ham Companion</h2>
-      <p>Android app for US hams. Find repeaters, program a radio over Bluetooth, and use APRS, Winlink, and packet from the phone.</p>
-      <p>Latest release: v0.9.70, December 29, 2026. Android 13 or newer, 64-bit ARM.</p>
-      <p><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">https://github.com/eastman-ui/Ham-Companion-Eastman-Labs</a></p>
-      <p><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/latest">Latest release</a></p>
-      <p class="note">Screenshots use Denver sample data and made-up callsigns.</p>
-      <nav class="jump" aria-label="Ham Companion features">
-        <a href="#map">Map</a>
-        <a href="#repeaters">My repeaters</a>
-        <a href="#radio">Radio</a>
-        <a href="#aprs">APRS</a>
-        <a href="#winlink-packet">Winlink and packet</a>
-        <a href="#lookup">Lookup and log</a>
-        <a href="#hf">HF, offline, ATAK</a>
-        <a href="#move">New phone</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Eastman Labs, back to top">
+        <img src="assets/web/logo-96.webp" width="40" height="40" alt="">
+        <span>Eastman Labs</span>
+      </a>
+      <nav class="site-nav" aria-label="Page sections">
+        <ul>
+          <li><a href="#map">Map</a></li>
+          <li><a href="#repeaters">My repeaters</a></li>
+          <li><a href="#radio">Radio</a></li>
+          <li><a href="#aprs">APRS</a></li>
+          <li><a href="#winlink-packet">Winlink</a></li>
+          <li><a href="#lookup">Lookup</a></li>
+          <li><a href="#hf">HF</a></li>
+          <li><a href="#install">Install</a></li>
+          <li><a href="#caveats">Caveats</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
       </nav>
-    </section>
+    </div>
+  </header>
 
-    <section class="panel feature" id="map" aria-labelledby="map-heading">
-      <h2 id="map-heading">Map</h2>
-      <ul>
-        <li>Repeaters, GMRS, DMR, Winlink gateways, packet nodes and BBSes, APRS, and airports near you.</li>
-        <li>Airport ATIS, tower, and ground frequencies. AM receive only.</li>
-        <li>Filters by service and band. Search by callsign, town, or frequency, with tune hints.</li>
-        <li>Line of sight, coverage, and a 3D terrain view.</li>
-        <li>Weather radar from NEXRAD.</li>
-        <li>Trip planner: find repeaters along a route and send the picks to the radio.</li>
-      </ul>
-      <div class="shots">
-        <figure>
-          <img src="assets/screenshots/01-map.jpg" width="540" height="1080" alt="Map of Denver with repeaters, Winlink gateways, DMR, and packet stations" loading="lazy">
-          <figcaption>Station map</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/02-map-filters.jpg" width="540" height="1080" alt="Filter menu with station types, bands, and weather radar" loading="lazy">
-          <figcaption>Filters</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/04-search-1-of-8.png" width="540" height="1080" alt="Search for a callsign, showing 1 of 8 matches and station details" loading="lazy">
-          <figcaption>Search and tune hints</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/03-weather-radar.jpg" width="540" height="1080" alt="Weather radar drawn over the station map" loading="lazy">
-          <figcaption>Weather radar</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/29-airport-frequencies.jpg" width="540" height="1080" alt="Airport frequencies for ATIS, tower, and ground" loading="lazy">
-          <figcaption>Airport frequencies</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/05-line-of-sight.jpg" width="540" height="1080" alt="Line of sight profile between the operator and a repeater" loading="lazy">
-          <figcaption>Line of sight</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/07-coverage.jpg" width="540" height="1080" alt="Estimated repeater coverage shaded on the map" loading="lazy">
-          <figcaption>Coverage</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/06-3d-terrain.jpg" width="540" height="1080" alt="3D terrain with the sight line drawn across it" loading="lazy">
-          <figcaption>3D terrain</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/08-trip.jpg" width="540" height="1080" alt="Trip planner listing repeaters along a route" loading="lazy">
-          <figcaption>Trip planner</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/09-trip-on-map.jpg" width="540" height="1080" alt="Route on the map with repeaters along it" loading="lazy">
-          <figcaption>Trip on the map</figcaption>
-        </figure>
-      </div>
-      <div class="carousel" data-carousel>
-        <div class="carousel-track" tabindex="0" aria-label="Map and search slides">
-          <img src="assets/slides/01-map-search/slide-01-cover.png" alt="Slide: The Map, every station around you" loading="lazy">
-          <img src="assets/slides/01-map-search/slide-02.png" alt="Slide: one map for every service" loading="lazy">
-          <img src="assets/slides/01-map-search/slide-03.png" alt="Slide: filter by service and band" loading="lazy">
-          <img src="assets/slides/01-map-search/slide-04.png" alt="Slide: search and tune hints" loading="lazy">
-          <img src="assets/slides/01-map-search/slide-05.png" alt="Slide: weather radar overlay" loading="lazy">
-          <img src="assets/slides/01-map-search/slide-06.png" alt="Slide: airport frequencies" loading="lazy">
-          <img src="assets/slides/01-map-search/slide-07-closing.png" alt="Slide: Eastman Labs closing card for the map set" loading="lazy">
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="brand-heading">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1 id="brand-heading">Built in the lab, tested on the air.</h1>
+          <p class="lede">HAM radio builds, packet, HF, and open-source radio tools.</p>
+          <div class="hero-app">
+            <h2>Ham Companion</h2>
+            <p>Android app for US hams. Find repeaters, program a radio over Bluetooth, and use APRS, Winlink, and packet from the phone.</p>
+            <p class="actions">
+              <a class="btn btn-primary" href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/latest">Get the app</a>
+              <a class="btn" href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">View on GitHub</a>
+            </p>
+            <dl class="specs">
+              <div><dt>Latest release</dt><dd>v0.9.70, December 29, 2026</dd></div>
+              <div><dt>Runs on</dt><dd>Android 13 or newer, 64-bit ARM</dd></div>
+            </dl>
+            <p class="small">Have a version before 0.9.67? <a href="#install">Uninstall it first</a>.</p>
+          </div>
         </div>
-        <div class="carousel-controls">
-          <button type="button" data-carousel-prev>Previous</button>
-          <span class="carousel-status" data-carousel-status></span>
-          <button type="button" data-carousel-next>Next</button>
-        </div>
-      </div>
-      <div class="carousel" data-carousel>
-        <div class="carousel-track" tabindex="0" aria-label="Line of sight and coverage slides">
-          <img src="assets/slides/02-los-coverage/slide-01-cover.png" alt="Slide: will it reach, line of sight, coverage, and 3D terrain" loading="lazy">
-          <img src="assets/slides/02-los-coverage/slide-02.png" alt="Slide: line of sight" loading="lazy">
-          <img src="assets/slides/02-los-coverage/slide-03.png" alt="Slide: coverage" loading="lazy">
-          <img src="assets/slides/02-los-coverage/slide-04.png" alt="Slide: 3D terrain" loading="lazy">
-          <img src="assets/slides/02-los-coverage/slide-05-closing.png" alt="Slide: Eastman Labs closing card for line of sight" loading="lazy">
-        </div>
-        <div class="carousel-controls">
-          <button type="button" data-carousel-prev>Previous</button>
-          <span class="carousel-status" data-carousel-status></span>
-          <button type="button" data-carousel-next>Next</button>
-        </div>
-      </div>
-      <div class="carousel" data-carousel>
-        <div class="carousel-track" tabindex="0" aria-label="Trip planner slides">
-          <img src="assets/slides/03-trip-planner/slide-01-cover.png" alt="Slide: trip planner, repeaters along your route" loading="lazy">
-          <img src="assets/slides/03-trip-planner/slide-02.png" alt="Slide: trip planner details" loading="lazy">
-          <img src="assets/slides/03-trip-planner/slide-03.png" alt="Slide: trip planner route" loading="lazy">
-          <img src="assets/slides/03-trip-planner/slide-04-closing.png" alt="Slide: Eastman Labs closing card for the trip planner" loading="lazy">
-        </div>
-        <div class="carousel-controls">
-          <button type="button" data-carousel-prev>Previous</button>
-          <span class="carousel-status" data-carousel-status></span>
-          <button type="button" data-carousel-next>Next</button>
+        <div class="hero-art">
+          <svg class="rings" viewBox="0 0 600 600" aria-hidden="true" focusable="false">
+            <circle cx="300" cy="300" r="150"/><circle cx="300" cy="300" r="205"/><circle cx="300" cy="300" r="260"/><circle cx="300" cy="300" r="298" class="ticks"/>
+          </svg>
+          <a class="phone" data-zoom href="assets/screenshots/01-map.jpg" data-title="Station map">
+            <img src="assets/web/01-map-640.webp" srcset="assets/web/01-map-320.webp 320w, assets/web/01-map-640.webp 640w" sizes="290px" width="640" height="1282" alt="Ham Companion map of Denver with repeaters, Winlink gateways, DMR, and packet stations" fetchpriority="high">
+          </a>
+          <img class="patch" src="assets/web/logo-480.webp" width="480" height="480" alt="Eastman Labs patch: a handheld radio, a compass with a blue east arrow, and the words Eastman Labs">
         </div>
       </div>
     </section>
 
-    <section class="panel feature" id="repeaters" aria-labelledby="repeaters-heading">
-      <h2 id="repeaters-heading">My repeaters</h2>
-      <ul>
-        <li>Add repeaters the public lists are missing.</li>
-        <li>Take a photo of a listing, use a screenshot, type it in, or import CSV, CHIRP CSV, or JSON.</li>
-        <li>They show on the map with the rest, and they stay after a station-data refresh.</li>
-      </ul>
-      <div class="shots">
-        <figure>
-          <img src="assets/screenshots/25-my-repeaters.jpg" width="540" height="1080" alt="My repeaters screen with add options" loading="lazy">
-          <figcaption>My repeaters</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/30-my-repeaters.jpg" width="540" height="1080" alt="Adding a repeater from a photo, screenshot, typed entry, or imported list" loading="lazy">
-          <figcaption>Add a repeater</figcaption>
-        </figure>
-      </div>
-      <figure class="slide-single">
-        <img src="assets/slides/07-lookup-log-data/slide-06.png" alt="Slide: My repeaters, add from a photo or import CSV, CHIRP CSV, or JSON" loading="lazy">
-      </figure>
-    </section>
+    <section class="band" id="map" aria-labelledby="map-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="map-heading">Map</h2>
+          <p>Repeaters, GMRS, DMR, Winlink gateways, packet nodes and BBSes, APRS, and airports near you.</p>
+        </div>
+        <div data-tabs aria-label="Map features">
+          <section class="tab-panel" id="map-stations">
+            <div class="panel-text">
+              <h3>Stations and search</h3>
+              <ul class="ticks-list">
+                <li>Filters by service and band.</li>
+                <li>Search by callsign, town, or frequency, with tune hints.</li>
+                <li>Weather radar from NEXRAD.</li>
+                <li>Airport ATIS, tower, and ground frequencies. AM receive only.</li>
+              </ul>
+            </div>
+            <div class="carousel bleed" data-carousel>
+              <ul class="track" aria-label="Station map and search screenshots">
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/01-map.jpg" data-title="Station map">
+                <img src="assets/web/01-map-640.webp" srcset="assets/web/01-map-320.webp 320w, assets/web/01-map-640.webp 640w" sizes="250px" width="640" height="1282" alt="Map of Denver with repeaters, Winlink gateways, DMR, and packet stations" loading="lazy">
+              </a>
+              <div class="cap"><h3>Station map</h3><p>Tap any station for frequency, offset, tone, mode and distance.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/02-map-filters.jpg" data-title="Filters">
+                <img src="assets/web/02-map-filters-640.webp" srcset="assets/web/02-map-filters-320.webp 320w, assets/web/02-map-filters-640.webp 640w" sizes="250px" width="640" height="1282" alt="Filter menu with station types, bands, and weather radar" loading="lazy">
+              </a>
+              <div class="cap"><h3>Filters</h3><p>Show or hide by service and by band: 2 m, 1.25 m, 70 cm, GMRS, HF.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/04-search-1-of-8.png" data-title="Search and tune hints">
+                <img src="assets/web/04-search-1-of-8-640.webp" srcset="assets/web/04-search-1-of-8-320.webp 320w, assets/web/04-search-1-of-8-640.webp 640w" sizes="250px" width="640" height="1282" alt="Search for a callsign, showing 1 of 8 matches and station details" loading="lazy">
+              </a>
+              <div class="cap"><h3>Search and tune hints</h3><p>Step through the matches. The app tells you what to tune to hear it. It never retunes your radio for you.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/03-weather-radar.jpg" data-title="Weather radar">
+                <img src="assets/web/03-weather-radar-640.webp" srcset="assets/web/03-weather-radar-320.webp 320w, assets/web/03-weather-radar-640.webp 640w" sizes="250px" width="640" height="1283" alt="Weather radar drawn over the station map" loading="lazy">
+              </a>
+              <div class="cap"><h3>Weather radar</h3><p>Live NEXRAD radar right on the station map. See storms moving toward your repeater, summit or campsite.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/29-airport-frequencies.jpg" data-title="Airport frequencies">
+                <img src="assets/web/29-airport-frequencies-640.webp" srcset="assets/web/29-airport-frequencies-320.webp 320w, assets/web/29-airport-frequencies-640.webp 640w" sizes="250px" width="640" height="1266" alt="Airport frequencies for ATIS, tower, and ground" loading="lazy">
+              </a>
+              <div class="cap"><h3>Airport frequencies</h3><p>For nearby airports. One tap sends a frequency to the radio as a channel.</p></div>
+            </li>
+              </ul>
+            </div>
+          </section>
+          <section class="tab-panel" id="map-reach">
+            <div class="panel-text">
+              <h3>Will it reach?</h3>
+              <p>Line of sight, coverage, and a 3D terrain view. Built for hilltop-and-canyon country.</p>
+            </div>
+            <div class="carousel bleed" data-carousel>
+              <ul class="track" aria-label="Line of sight and coverage screenshots">
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/05-line-of-sight.jpg" data-title="Line of sight">
+                <img src="assets/web/05-line-of-sight-640.webp" srcset="assets/web/05-line-of-sight-320.webp 320w, assets/web/05-line-of-sight-640.webp 640w" sizes="250px" width="640" height="1282" alt="Line of sight profile between the operator and a repeater" loading="lazy">
+              </a>
+              <div class="cap"><h3>Line of sight</h3><p>Terrain profile between you and the station. See what ridge is in the way before you key up.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/07-coverage.jpg" data-title="Coverage">
+                <img src="assets/web/07-coverage-640.webp" srcset="assets/web/07-coverage-320.webp 320w, assets/web/07-coverage-640.webp 640w" sizes="250px" width="640" height="1283" alt="Estimated repeater coverage shaded on the map" loading="lazy">
+              </a>
+              <div class="cap"><h3>Coverage</h3><p>Estimated footprint for handheld, car or home station. Pick the repeater that actually covers where you'll be.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/06-3d-terrain.jpg" data-title="3D terrain">
+                <img src="assets/web/06-3d-terrain-640.webp" srcset="assets/web/06-3d-terrain-320.webp 320w, assets/web/06-3d-terrain-640.webp 640w" sizes="250px" width="640" height="1282" alt="3D terrain with the sight line drawn across it" loading="lazy">
+              </a>
+              <div class="cap"><h3>3D terrain</h3><p>Tilt into 3D terrain to read ridges and valleys.</p></div>
+            </li>
+              </ul>
+            </div>
+          </section>
+          <section class="tab-panel" id="map-trip">
+            <div class="panel-text">
+              <h3>Trip planner</h3>
+              <p>Find repeaters along a route and send the picks to the radio.</p>
+            </div>
+            <div class="carousel bleed" data-carousel>
+              <ul class="track" aria-label="Trip planner screenshots">
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/08-trip.jpg" data-title="Trip planner">
+                <img src="assets/web/08-trip-640.webp" srcset="assets/web/08-trip-320.webp 320w, assets/web/08-trip-640.webp 640w" sizes="250px" width="640" height="1283" alt="Trip planner listing repeaters along a route" loading="lazy">
+              </a>
+              <div class="cap"><h3>Trip planner</h3><p>Pick a destination, get stations along the way. Filter by service and band for the trip.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/09-trip-on-map.jpg" data-title="Trip on the map">
+                <img src="assets/web/09-trip-on-map-640.webp" srcset="assets/web/09-trip-on-map-320.webp 320w, assets/web/09-trip-on-map-640.webp 640w" sizes="250px" width="640" height="1282" alt="Route on the map with repeaters along it" loading="lazy">
+              </a>
+              <div class="cap"><h3>Trip on the map</h3><p>Route with repeaters plotted along it. Send the list straight to the radio as channels.</p></div>
+            </li>
+              </ul>
+            </div>
+          </section>
+        </div>
+        <p class="small">Screenshots use Denver sample data. Some maps also show public stations.</p>
 
-    <section class="panel feature" id="radio" aria-labelledby="radio-heading">
-      <h2 id="radio-heading">Radio programming</h2>
-      <ul>
-        <li>Read the radio over Bluetooth, add channels from the map or nearby, and write them back.</li>
-        <li>Every write is backed up first and checked afterwards.</li>
-        <li>Channel sets and CSV import.</li>
-        <li>BTECH UV-Pro on stock firmware, including APRS and packet KISS.</li>
-        <li>Baofeng UV-5R Mini on stock firmware or HRL (WABI).</li>
-        <li>Radtel RT-950 Pro on stock firmware, Ferrite, or Hiram. JS8 with Hiram.</li>
-      </ul>
-      <p class="note">Some radio features have not been confirmed on the air. The repository radio guide lists what works on each radio.</p>
-      <div class="shots">
-        <figure>
-          <img src="assets/screenshots/10-radio-channels.jpg" width="540" height="1080" alt="Channels read from a radio, in groups" loading="lazy">
-          <figcaption>Channels</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/11-add-channels.jpg" width="540" height="1080" alt="Adding nearby channels by type, band, and distance" loading="lazy">
-          <figcaption>Add nearby</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/12-channel-sets.jpg" width="540" height="1080" alt="Ready-made channel sets" loading="lazy">
-          <figcaption>Channel sets</figcaption>
-        </figure>
-      </div>
-      <div class="carousel" data-carousel>
-        <div class="carousel-track" tabindex="0" aria-label="Radio programming slides">
-          <img src="assets/slides/04-radio-programming/slide-01-cover.png" alt="Slide: program the radio over Bluetooth" loading="lazy">
-          <img src="assets/slides/04-radio-programming/slide-02.png" alt="Slide: radio programming details" loading="lazy">
-          <img src="assets/slides/04-radio-programming/slide-03.png" alt="Slide: radio programming details" loading="lazy">
-          <img src="assets/slides/04-radio-programming/slide-04.png" alt="Slide: radio programming details" loading="lazy">
-          <img src="assets/slides/04-radio-programming/slide-05-closing.png" alt="Slide: Eastman Labs closing card for radio programming" loading="lazy">
-        </div>
-        <div class="carousel-controls">
-          <button type="button" data-carousel-prev>Previous</button>
-          <span class="carousel-status" data-carousel-status></span>
-          <button type="button" data-carousel-next>Next</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="panel feature" id="aprs" aria-labelledby="aprs-heading">
-      <h2 id="aprs-heading">APRS</h2>
-      <ul>
-        <li>Stations heard, by radio or internet.</li>
-        <li>Messaging, including an SMS gateway and Winlink by APRS.</li>
-        <li>Beacons and weather requests.</li>
-      </ul>
-      <div class="shots">
-        <figure>
-          <img src="assets/screenshots/13-aprs.jpg" width="540" height="1080" alt="Stations heard on APRS" loading="lazy">
-          <figcaption>Heard stations</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/14-aprs-send.png" width="540" height="1080" alt="Sending an APRS message" loading="lazy">
-          <figcaption>Send a message</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/28-aprs-settings.jpg" width="540" height="1080" alt="APRS settings for callsign, SSID, and listening area" loading="lazy">
-          <figcaption>APRS settings</figcaption>
-        </figure>
-      </div>
-      <div class="carousel" data-carousel>
-        <div class="carousel-track" tabindex="0" aria-label="APRS slides">
-          <img src="assets/slides/05-aprs/slide-01-cover.png" alt="Slide: APRS, RF and internet on one screen" loading="lazy">
-          <img src="assets/slides/05-aprs/slide-02.png" alt="Slide: APRS details" loading="lazy">
-          <img src="assets/slides/05-aprs/slide-03.png" alt="Slide: APRS details" loading="lazy">
-          <img src="assets/slides/05-aprs/slide-04.png" alt="Slide: APRS details" loading="lazy">
-          <img src="assets/slides/05-aprs/slide-05-closing.png" alt="Slide: Eastman Labs closing card for APRS" loading="lazy">
-        </div>
-        <div class="carousel-controls">
-          <button type="button" data-carousel-prev>Previous</button>
-          <span class="carousel-status" data-carousel-status></span>
-          <button type="button" data-carousel-next>Next</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="panel feature" id="winlink-packet" aria-labelledby="winlink-heading">
-      <h2 id="winlink-heading">Winlink and packet</h2>
-      <ul>
-        <li>Winlink email by radio through a nearby gateway, or by internet.</li>
-        <li>Packet terminal for nodes and BBSes.</li>
-        <li>AX.25 connected mode over Bluetooth KISS.</li>
-      </ul>
-      <div class="shots">
-        <figure>
-          <img src="assets/screenshots/15-winlink.jpg" width="540" height="1080" alt="Winlink inbox and nearby gateways" loading="lazy">
-          <figcaption>Winlink</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/16-winlink-message.jpg" width="540" height="1080" alt="Reading a Winlink message" loading="lazy">
-          <figcaption>Winlink message</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/19-packet-terminal.png" width="540" height="1080" alt="Packet terminal ready to connect" loading="lazy">
-          <figcaption>Packet terminal</figcaption>
-        </figure>
-      </div>
-      <div class="carousel" data-carousel>
-        <div class="carousel-track" tabindex="0" aria-label="Winlink and packet slides">
-          <img src="assets/slides/06-winlink-packet/slide-01-cover.png" alt="Slide: Winlink and packet, email and BBS over radio" loading="lazy">
-          <img src="assets/slides/06-winlink-packet/slide-02.png" alt="Slide: Winlink and packet details" loading="lazy">
-          <img src="assets/slides/06-winlink-packet/slide-03.png" alt="Slide: Winlink and packet details" loading="lazy">
-          <img src="assets/slides/06-winlink-packet/slide-04.png" alt="Slide: Winlink and packet details" loading="lazy">
-          <img src="assets/slides/06-winlink-packet/slide-05-closing.png" alt="Slide: Eastman Labs closing card for Winlink and packet" loading="lazy">
-        </div>
-        <div class="carousel-controls">
-          <button type="button" data-carousel-prev>Previous</button>
-          <span class="carousel-status" data-carousel-status></span>
-          <button type="button" data-carousel-next>Next</button>
-        </div>
+        <section class="inset" id="repeaters" aria-labelledby="repeaters-heading">
+          <div class="inset-text">
+            <h2 id="repeaters-heading">My repeaters</h2>
+            <p>Add repeaters the public lists are missing.</p>
+            <ul class="ticks-list">
+              <li>Take a photo of a listing, sign or card and it fills in the form for you to check.</li>
+              <li>Use a screenshot, type it in, or import CSV, CHIRP CSV, or JSON.</li>
+              <li>They show on the map with the rest, and they stay after a station-data refresh.</li>
+            </ul>
+          </div>
+          <a class="phone phone-cut" data-zoom href="assets/screenshots/25-my-repeaters.jpg" data-title="My repeaters">
+            <img src="assets/web/25-my-repeaters-640.webp" srcset="assets/web/25-my-repeaters-320.webp 320w, assets/web/25-my-repeaters-640.webp 640w" sizes="250px" width="640" height="1283" alt="My repeaters screen: take a photo, use a photo or screenshot, type it in, or import a list" loading="lazy">
+          </a>
+        </section>
       </div>
     </section>
 
-    <section class="panel feature" id="lookup" aria-labelledby="lookup-heading">
-      <h2 id="lookup-heading">Lookup and log</h2>
-      <ul>
-        <li>Offline FCC callsign data.</li>
-        <li>Contact log with signal reports such as 5-5, 599, or -12.</li>
-        <li>ADIF export for other logging programs.</li>
-        <li>Station data sources, refreshable, and usable offline after download.</li>
-      </ul>
-      <div class="shots">
-        <figure>
-          <img src="assets/screenshots/17-callsign-lookup.jpg" width="540" height="1080" alt="Looking up a US callsign from offline FCC data" loading="lazy">
-          <figcaption>Callsign lookup</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/18-contact-log.jpg" width="540" height="1080" alt="Contact log" loading="lazy">
-          <figcaption>Contact log</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/27-callsign-data.jpg" width="540" height="1080" alt="Callsign data and updates" loading="lazy">
-          <figcaption>Callsign data</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/24-station-data.jpg" width="540" height="1080" alt="Station data sources and dates" loading="lazy">
-          <figcaption>Station data</figcaption>
-        </figure>
-      </div>
-      <div class="carousel" data-carousel>
-        <div class="carousel-track" tabindex="0" aria-label="Lookup and log slides">
-          <img src="assets/slides/07-lookup-log-data/slide-01-cover.png" alt="Slide: lookup and log" loading="lazy">
-          <img src="assets/slides/07-lookup-log-data/slide-02.png" alt="Slide: lookup and log details" loading="lazy">
-          <img src="assets/slides/07-lookup-log-data/slide-03.png" alt="Slide: lookup and log details" loading="lazy">
-          <img src="assets/slides/07-lookup-log-data/slide-05.png" alt="Slide: station data sources" loading="lazy">
-          <img src="assets/slides/07-lookup-log-data/slide-06-closing.png" alt="Slide: Eastman Labs closing card for lookup and log" loading="lazy">
+    <section class="band paper" id="radio" aria-labelledby="radio-heading">
+      <div class="wrap split">
+        <div class="split-text">
+          <h2 id="radio-heading">Radio programming</h2>
+          <p class="lead">Read the radio over Bluetooth, add channels from the map or nearby, and write them back. No cable, no CPS.</p>
+          <ul class="ticks-list">
+            <li>Every write is backed up first and checked afterwards.</li>
+            <li>Channel sets and CSV import.</li>
+          </ul>
+          <table class="radios">
+            <caption>Radios it works with</caption>
+            <thead><tr><th scope="col">Radio</th><th scope="col">Firmware</th><th scope="col">Also</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">BTECH UV-Pro</th><td>Stock</td><td>APRS and packet KISS</td></tr>
+              <tr><th scope="row">Baofeng UV-5R Mini</th><td>Stock or HRL (WABI)</td><td></td></tr>
+              <tr><th scope="row">Radtel RT-950 Pro</th><td>Stock, Ferrite, or Hiram</td><td>JS8 with Hiram</td></tr>
+            </tbody>
+          </table>
+          <p class="caution">Some radio features have not been confirmed on the air. The <a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">repository</a> radio guide lists what works on each radio.</p>
         </div>
-        <div class="carousel-controls">
-          <button type="button" data-carousel-prev>Previous</button>
-          <span class="carousel-status" data-carousel-status></span>
-          <button type="button" data-carousel-next>Next</button>
+        <div class="carousel bleed" data-carousel>
+          <ul class="track" aria-label="Radio programming screenshots">
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/10-radio-channels.jpg" data-title="Channels">
+                <img src="assets/web/10-radio-channels-640.webp" srcset="assets/web/10-radio-channels-320.webp 320w, assets/web/10-radio-channels-640.webp 640w" sizes="250px" width="640" height="1283" alt="Channels read from a radio, in groups" loading="lazy">
+              </a>
+              <div class="cap"><h3>Channels</h3><p>Read and write the radio's channels, in groups.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/11-add-channels.jpg" data-title="Add nearby">
+                <img src="assets/web/11-add-channels-640.webp" srcset="assets/web/11-add-channels-320.webp 320w, assets/web/11-add-channels-640.webp 640w" sizes="250px" width="640" height="1282" alt="Adding nearby channels by type, band, and distance" loading="lazy">
+              </a>
+              <div class="cap"><h3>Add nearby</h3><p>Nearest repeaters, GMRS, Winlink, DMR or packet within a radius you set. By your location, map center, or a dropped pin.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/12-channel-sets.jpg" data-title="Channel sets">
+                <img src="assets/web/12-channel-sets-640.webp" srcset="assets/web/12-channel-sets-320.webp 320w, assets/web/12-channel-sets-640.webp 640w" sizes="250px" width="640" height="1282" alt="Ready-made channel sets" loading="lazy">
+              </a>
+              <div class="cap"><h3>Channel sets</h3><p>Ham calling, NOAA weather, MURS, FRS/GMRS, marine, public safety interop. Receive only where required.</p></div>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="panel feature" id="hf" aria-labelledby="hf-heading">
-      <h2 id="hf-heading">HF, offline maps, and ATAK</h2>
-      <ul>
-        <li>HF band conditions.</li>
-        <li>JS8: run Hiram's JS8 screen from the phone on an RT-950 Pro.</li>
-        <li>Offline maps, including .mbtiles and topo maps from the free T.REX Map Server.</li>
-        <li>Share heard stations and repeaters to ATAK.</li>
-      </ul>
-      <div class="shots">
-        <figure>
-          <img src="assets/screenshots/22-hf-conditions.jpg" width="540" height="1080" alt="HF band conditions and space weather" loading="lazy">
-          <figcaption>HF conditions</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/mine-js8.jpg" width="540" height="1080" alt="JS8 screen" loading="lazy">
-          <figcaption>JS8</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/23-offline-maps.jpg" width="540" height="1080" alt="Saved and imported offline maps" loading="lazy">
-          <figcaption>Offline maps</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/screenshots/26-atak.jpg" width="540" height="1080" alt="Sharing stations with ATAK" loading="lazy">
-          <figcaption>ATAK</figcaption>
-        </figure>
+    <div class="band">
+      <div class="wrap duo">
+        <section id="aprs" aria-labelledby="aprs-heading">
+          <h2 id="aprs-heading">APRS</h2>
+          <ul class="ticks-list">
+            <li>Stations heard, by radio or internet.</li>
+            <li>Messaging, including an SMS gateway and Winlink by APRS.</li>
+            <li>Beacons and weather requests.</li>
+          </ul>
+          <div class="carousel single" data-carousel>
+            <ul class="track" aria-label="APRS screenshots">
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/13-aprs.jpg" data-title="Heard stations">
+                <img src="assets/web/13-aprs-640.webp" srcset="assets/web/13-aprs-320.webp 320w, assets/web/13-aprs-640.webp 640w" sizes="250px" width="640" height="1283" alt="Stations heard on APRS" loading="lazy">
+              </a>
+              <div class="cap"><h3>Heard stations</h3><p>Live APRS stations around you, on RF via the radio or via internet. Position, distance and last heard at a glance.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/14-aprs-send.png" data-title="Send a message">
+                <img src="assets/web/14-aprs-send-640.webp" srcset="assets/web/14-aprs-send-320.webp 320w, assets/web/14-aprs-send-640.webp 640w" sizes="250px" width="640" height="1282" alt="Sending an APRS message" loading="lazy">
+              </a>
+              <div class="cap"><h3>Send a message</h3><p>The digipeater hint shows the nearest digi your radio has heard. Text a phone by SMS gateway, aliases supported. Winlink by APRS: login, list, read, reply.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/28-aprs-settings.jpg" data-title="APRS settings">
+                <img src="assets/web/28-aprs-settings-640.webp" srcset="assets/web/28-aprs-settings-320.webp 320w, assets/web/28-aprs-settings-640.webp 640w" sizes="250px" width="640" height="1282" alt="APRS settings for callsign, SSID, and listening area" loading="lazy">
+              </a>
+              <div class="cap"><h3>APRS settings</h3><p>Callsign and SSID per radio. Internet area radius, heard-station retention, message sounds.</p></div>
+            </li>
+            </ul>
+          </div>
+        </section>
+        <section id="winlink-packet" aria-labelledby="winlink-heading">
+          <h2 id="winlink-heading">Winlink and packet</h2>
+          <ul class="ticks-list">
+            <li>Winlink email by radio through a nearby gateway, or by internet.</li>
+            <li>Packet terminal for nodes and BBSes.</li>
+            <li>AX.25 connected mode over Bluetooth KISS.</li>
+          </ul>
+          <div class="carousel single" data-carousel>
+            <ul class="track" aria-label="Winlink and packet screenshots">
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/15-winlink.jpg" data-title="Winlink">
+                <img src="assets/web/15-winlink-640.webp" srcset="assets/web/15-winlink-320.webp 320w, assets/web/15-winlink-640.webp 640w" sizes="250px" width="640" height="1284" alt="Winlink inbox and nearby gateways" loading="lazy">
+              </a>
+              <div class="cap"><h3>Winlink</h3><p>Inbox, outbox, and nearby gateways. Connect by internet or over RF through the radio.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/16-winlink-message.jpg" data-title="Winlink message">
+                <img src="assets/web/16-winlink-message-640.webp" srcset="assets/web/16-winlink-message-320.webp 320w, assets/web/16-winlink-message-640.webp 640w" sizes="250px" width="640" height="1283" alt="Reading a Winlink message" loading="lazy">
+              </a>
+              <div class="cap"><h3>Winlink message</h3><p>Full message view with Reply and APRS message options. Net check-ins from the field, no laptop.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/19-packet-terminal.png" data-title="Packet terminal">
+                <img src="assets/web/19-packet-terminal-640.webp" srcset="assets/web/19-packet-terminal-320.webp 320w, assets/web/19-packet-terminal-640.webp 640w" sizes="250px" width="640" height="577" alt="Packet terminal ready to connect" loading="lazy">
+              </a>
+              <div class="cap"><h3>Packet terminal</h3><p>Connect to VHF nodes and BBSes over Bluetooth KISS (UV-Pro). Saved routes, session view, type-and-send terminal.</p></div>
+            </li>
+            </ul>
+          </div>
+        </section>
+        <p class="caution duo-note">Winlink by radio and connected packet sessions have not been confirmed on the air. See <a href="#caveats">Caveats</a>.</p>
       </div>
-      <div class="carousel" data-carousel>
-        <div class="carousel-track" tabindex="0" aria-label="HF, offline, and ATAK slides">
-          <img src="assets/slides/08-hf-offline-atak/slide-01-cover.png" alt="Slide: HF, offline, and ATAK" loading="lazy">
-          <img src="assets/slides/08-hf-offline-atak/slide-02.png" alt="Slide: HF, offline, and ATAK details" loading="lazy">
-          <img src="assets/slides/08-hf-offline-atak/slide-03.png" alt="Slide: HF, offline, and ATAK details" loading="lazy">
-          <img src="assets/slides/08-hf-offline-atak/slide-04.png" alt="Slide: HF, offline, and ATAK details" loading="lazy">
-          <img src="assets/slides/08-hf-offline-atak/slide-05-closing.png" alt="Slide: Eastman Labs closing card for HF, offline, and ATAK" loading="lazy">
+    </div>
+
+    <section class="band solid" id="lookup" aria-labelledby="lookup-heading">
+      <div class="wrap split split-flip">
+        <div class="split-text">
+          <h2 id="lookup-heading">Lookup and log</h2>
+          <p class="lead">Offline data that stays current.</p>
+          <ul class="ticks-list">
+            <li>Offline FCC callsign data.</li>
+            <li>Contact log with signal reports such as <span class="nowrap">5-5</span>, 599, or <span class="nowrap">-12</span>.</li>
+            <li>ADIF export for other logging programs.</li>
+            <li>Station data sources, refreshable, and usable offline after download.</li>
+          </ul>
         </div>
-        <div class="carousel-controls">
-          <button type="button" data-carousel-prev>Previous</button>
-          <span class="carousel-status" data-carousel-status></span>
-          <button type="button" data-carousel-next>Next</button>
+        <div class="carousel" data-carousel>
+          <ul class="track" aria-label="Lookup and log screenshots">
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/17-callsign-lookup.jpg" data-title="Callsign lookup">
+                <img src="assets/web/17-callsign-lookup-640.webp" srcset="assets/web/17-callsign-lookup-320.webp 320w, assets/web/17-callsign-lookup-640.webp 640w" sizes="250px" width="640" height="726" alt="Looking up a US callsign from offline FCC data" loading="lazy">
+              </a>
+              <div class="cap"><h3>Callsign lookup</h3><p>FCC callsign data is included with each release.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/18-contact-log.jpg" data-title="Contact log">
+                <img src="assets/web/18-contact-log-640.webp" srcset="assets/web/18-contact-log-320.webp 320w, assets/web/18-contact-log-640.webp 640w" sizes="250px" width="640" height="1283" alt="Contact log" loading="lazy">
+              </a>
+              <div class="cap"><h3>Contact log</h3><p>Log contacts with grid, frequency, time and signal reports.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/27-callsign-data.jpg" data-title="Callsign data">
+                <img src="assets/web/27-callsign-data-640.webp" srcset="assets/web/27-callsign-data-320.webp 320w, assets/web/27-callsign-data-640.webp 640w" sizes="250px" width="640" height="1283" alt="Callsign data and updates" loading="lazy">
+              </a>
+              <div class="cap"><h3>Callsign data</h3><p>Daily updates, about 0.5 MB, when you have internet.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/24-station-data.jpg" data-title="Station data">
+                <img src="assets/web/24-station-data-640.webp" srcset="assets/web/24-station-data-320.webp 320w, assets/web/24-station-data-640.webp 640w" sizes="250px" width="640" height="1283" alt="Station data sources and dates" loading="lazy">
+              </a>
+              <div class="cap"><h3>Station data</h3><p>Six sources: FAA NASR airports, aprs-is, hearham, tprfn, winlink, ww2bsa. Refresh on demand.</p></div>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="panel feature" id="move" aria-labelledby="move-heading">
-      <h2 id="move-heading">Move to a new phone</h2>
-      <ul>
-        <li>Settings, contacts, presets, own repeaters, and trips in one file.</li>
-        <li>Passwords and paired radios are left out.</li>
-      </ul>
-      <p class="note">The v0.9.70 notes say these items were tested on an emulated phone, not yet on a real one.</p>
+    <section class="band" id="hf" aria-labelledby="hf-heading">
+      <div class="wrap">
+        <h2 id="hf-heading">HF, offline maps, and ATAK</h2>
+        <ul class="tiles" data-gallery>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/22-hf-conditions.jpg" data-title="HF conditions">
+                <img src="assets/web/22-hf-conditions-640.webp" srcset="assets/web/22-hf-conditions-320.webp 320w, assets/web/22-hf-conditions-640.webp 640w" sizes="250px" width="640" height="1283" alt="HF band conditions and space weather" loading="lazy">
+              </a>
+              <div class="cap"><h3>HF conditions</h3><p>HF band ratings with SFI, Kp and X-ray. Check before you call CQ.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/mine-js8.jpg" data-title="JS8">
+                <img src="assets/web/mine-js8-640.webp" srcset="assets/web/mine-js8-320.webp 320w, assets/web/mine-js8-640.webp 640w" sizes="250px" width="640" height="1283" alt="JS8 screen" loading="lazy">
+              </a>
+              <div class="cap"><h3>JS8</h3><p>Run Hiram's JS8 screen from the phone on an RT-950 Pro.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/23-offline-maps.jpg" data-title="Offline maps">
+                <img src="assets/web/23-offline-maps-640.webp" srcset="assets/web/23-offline-maps-320.webp 320w, assets/web/23-offline-maps-640.webp 640w" sizes="250px" width="640" height="1283" alt="Saved and imported offline maps" loading="lazy">
+              </a>
+              <div class="cap"><h3>Offline maps</h3><p>Save map areas for no-service country. Import .mbtiles and topo maps from the free T.REX Map Server.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/26-atak.jpg" data-title="ATAK">
+                <img src="assets/web/26-atak-640.webp" srcset="assets/web/26-atak-320.webp 320w, assets/web/26-atak-640.webp 640w" sizes="250px" width="640" height="1283" alt="Sharing stations with ATAK" loading="lazy">
+              </a>
+              <div class="cap"><h3>ATAK</h3><p>Share heard stations and repeaters to ATAK. Your radio picture on the team map.</p></div>
+            </li>
+        </ul>
+        <section class="strip" id="move" aria-labelledby="move-heading">
+          <h2 id="move-heading">Move to a new phone</h2>
+          <div>
+            <p>Settings, contacts, presets, own repeaters, and trips in one file. Passwords and paired radios are left out.</p>
+            <p class="small">The v0.9.70 notes say these items were tested on an emulated phone, not yet on a real one.</p>
+          </div>
+        </section>
+      </div>
     </section>
 
-    <section class="panel feature" id="caveats" aria-labelledby="caveats-heading">
-      <h2 id="caveats-heading">Caveats</h2>
-      <ul>
-        <li>Early version. Read the radio first and keep the backup the app saves before writing.</li>
-        <li>Transmitting needs a license in most countries, including the US.</li>
-        <li>Repeater data comes from public lists and can be old or wrong. Check before you rely on it. Do not depend on the app in an emergency.</li>
-        <li>Callsign, airport, and GMRS data cover the United States.</li>
-        <li>Winlink plain mail is not private. Anyone can read what goes over the radio.</li>
-        <li>Position beacons are public.</li>
-        <li>Winlink by radio, connected packet sessions, and JS8 sending have not been confirmed on the air.</li>
-        <li>WXNOW weather replies need a position beacon first.</li>
-        <li>Install from the APK on the latest release, or add the repository to Obtainium.</li>
-        <li>A version before 0.9.67 must be uninstalled first. Newer builds use a different signing key. Uninstalling deletes that app's settings, messages, and presets.</li>
-      </ul>
+    <section class="band paper" id="install" aria-labelledby="install-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="install-heading">Install</h2>
+          <p>Latest release: v0.9.70, December 29, 2026.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Check the phone</h3>
+            <p>Android 13 or newer, 64-bit ARM.</p>
+          </li>
+          <li class="step-warn">
+            <h3>Remove an old version</h3>
+            <p>A version before 0.9.67 must be uninstalled first. Newer builds use a different signing key.</p>
+            <p><strong>Uninstalling deletes that app's settings, messages, and presets.</strong></p>
+          </li>
+          <li>
+            <h3>Install</h3>
+            <p>Install from the APK on the latest release, or add the repository to Obtainium.</p>
+          </li>
+          <li>
+            <h3>Read the radio first</h3>
+            <p>Early version. Keep the backup the app saves before writing.</p>
+          </li>
+        </ol>
+        <p class="actions">
+          <a class="btn btn-primary" href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/latest">Get the latest release</a>
+          <a class="btn" href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">Ham Companion repository</a>
+        </p>
+      </div>
     </section>
 
-    <section class="panel feature" id="credits" aria-labelledby="credits-heading">
-      <h2 id="credits-heading">Credits</h2>
-      <ul>
-        <li>Map data (c) OpenStreetMap contributors, OpenFreeMap.</li>
-        <li>Radar NEXRAD, Iowa State University (IEM).</li>
-        <li>APRS2TAK, PocketPacket, PocketRepeater, and WABI by Bub's Garage (MIT), where used.</li>
-      </ul>
-    </section>
-
-    <section class="panel" aria-labelledby="links-heading">
-      <h2 id="links-heading">Links</h2>
-      <ul class="link-list">
-        <li><a href="https://www.instagram.com/eastman.labs/">Instagram @eastman.labs</a></li>
-        <li><a href="https://www.facebook.com/eastman.labs/">Facebook @eastman.labs</a></li>
-        <li><a href="https://www.tiktok.com/@eastman.labs">TikTok @eastman.labs</a></li>
-        <li><a href="https://github.com/eastman-ui">GitHub https://github.com/eastman-ui</a></li>
-        <li><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">Ham Companion repository</a></li>
-        <li><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/latest">Latest release</a></li>
-      </ul>
-      <p class="note">Contact by Instagram DM or a GitHub issue.</p>
+    <section class="band" id="caveats" aria-labelledby="caveats-heading">
+      <div class="wrap">
+        <h2 id="caveats-heading">Caveats</h2>
+        <div class="caveats">
+          <div>
+            <h3>On the air</h3>
+            <ul>
+              <li>Transmitting needs a license in most countries, including the US.</li>
+              <li>Winlink plain mail is not private. Anyone can read what goes over the radio.</li>
+              <li>Position beacons are public.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Station data</h3>
+            <ul>
+              <li>Repeater data comes from public lists and can be old or wrong. Check before you rely on it. <strong>Do not depend on the app in an emergency.</strong></li>
+              <li>Callsign, airport, and GMRS data cover the United States.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Still early</h3>
+            <ul>
+              <li>Winlink by radio, connected packet sessions, and JS8 sending have not been confirmed on the air.</li>
+              <li>WXNOW weather replies need a position beacon first.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <p>Eastman Labs. KO6QKC. San Pedro, CA.</p>
+    <div class="wrap footer-grid">
+      <section id="about" aria-labelledby="about-heading" class="about">
+        <img src="assets/web/logo-480.webp" width="120" height="120" alt="" loading="lazy">
+        <div>
+          <h2 id="about-heading">About</h2>
+          <p>I'm Ethan, KO6QKC, based in San Pedro, CA. I build radio apps, mesh/packet nodes, and DIY gear. Currently ham-companion for Android, OpenMANET/ATAK, and HF digital.</p>
+          <p>Contact by Instagram DM or a GitHub issue.</p>
+        </div>
+      </section>
+      <section aria-labelledby="links-heading">
+        <h2 id="links-heading">Links</h2>
+        <ul class="link-list">
+          <li><a href="https://www.instagram.com/eastman.labs/"><span>Instagram</span> @eastman.labs</a></li>
+          <li><a href="https://www.facebook.com/eastman.labs/"><span>Facebook</span> @eastman.labs</a></li>
+          <li><a href="https://www.tiktok.com/@eastman.labs"><span>TikTok</span> @eastman.labs</a></li>
+          <li><a href="https://github.com/eastman-ui"><span>GitHub</span> eastman-ui</a></li>
+        </ul>
+      </section>
+      <section id="credits" aria-labelledby="credits-heading">
+        <h2 id="credits-heading">Credits</h2>
+        <ul class="credits">
+          <li>Map data © OpenStreetMap contributors, OpenFreeMap.</li>
+          <li>Radar NEXRAD, Iowa State University (IEM).</li>
+          <li>APRS2TAK, PocketPacket, PocketRepeater, and WABI by Bub's Garage (MIT), where used.</li>
+        </ul>
+      </section>
     </div>
+    <div class="wrap colophon"><p>Eastman Labs. KO6QKC. San Pedro, CA.</p></div>
   </footer>
-  <script src="js/carousel.js"></script>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-bar">
+      <h2 id="lightbox-title"></h2>
+      <span class="lightbox-count" aria-live="polite"></span>
+      <button type="button" class="icon-btn" data-close aria-label="Close picture">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="lightbox-stage">
+      <button type="button" class="icon-btn" data-prev aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="lightbox-pic"></div>
+      <button type="button" class="icon-btn" data-next aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <p class="lightbox-text"></p>
+  </dialog>
 </body>
 </html>
