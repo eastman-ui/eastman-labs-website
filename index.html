@@ -64,7 +64,7 @@
               <a class="btn" href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">View on GitHub</a>
             </p>
             <dl class="specs">
-              <div><dt>Latest release</dt><dd>v0.9.73, December 29, 2026</dd></div>
+              <div><dt>Latest release</dt><dd>v0.9.74, December 30, 2026</dd></div>
               <div><dt>Runs on</dt><dd>Android 13 or newer, 64-bit ARM</dd></div>
             </dl>
             <p class="small">Have a version before 0.9.67? <a href="#install">Uninstall it first if you install by hand</a>. Obtainium does not need an uninstall.</p>
@@ -86,7 +86,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="map-heading">Map</h2>
-          <p>Repeaters, GMRS, DMR, Winlink gateways, packet nodes and BBSes, APRS, airports, and live aircraft near you.</p>
+          <p>Repeaters, GMRS, DMR, Winlink gateways, packet nodes and BBSes, APRS, airports, live aircraft, weather balloons, and drones near you.</p>
         </div>
         <div data-tabs aria-label="Map features">
           <section class="tab-panel" id="map-stations">
@@ -99,6 +99,9 @@
                 <li>Airport ATIS, tower, and ground frequencies. AM receive only.</li>
                 <li>Every repeater at a shared spot, listed under "Also at this spot". Missing FM receive tones are called out.</li>
                 <li>Live aircraft from adsb.lol, with altitude, speed, and heading. Not for flying or keeping clear of aircraft.</li>
+                <li>Airport weather in plain words, for any airport worldwide.</li>
+                <li>Weather balloons from SondeHub, with their readings and predicted landing spot.</li>
+                <li>Nearby drones that broadcast their position, heard by the phone's own Bluetooth and Wi-Fi. Experimental, not yet tried with a real drone.</li>
               </ul>
             </div>
             <div class="carousel bleed" data-carousel>
@@ -111,9 +114,9 @@
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/02-map-filters.jpg" data-title="Filters">
-                <img src="assets/web/02-map-filters-640.webp" srcset="assets/web/02-map-filters-320.webp 320w, assets/web/02-map-filters-640.webp 640w" sizes="250px" width="640" height="1306" alt="Filter menu with station types, bands, and weather radar" loading="lazy">
+                <img src="assets/web/02-map-filters-640.webp" srcset="assets/web/02-map-filters-320.webp 320w, assets/web/02-map-filters-640.webp 640w" sizes="250px" width="640" height="1387" alt="Filter tiles for station types, bands, and map layers" loading="lazy">
               </a>
-              <div class="cap"><h3>Filters</h3><p>Show or hide by service and by band: 2 m, 1.25 m, 70 cm, GMRS, HF.</p></div>
+              <div class="cap"><h3>Filters</h3><p>Stations, bands, and map layers as tiles, all on one screen.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/04-search-1-of-8.png" data-title="Search and tune hints">
@@ -132,6 +135,24 @@
                 <img src="assets/web/29-airport-frequencies-640.webp" srcset="assets/web/29-airport-frequencies-320.webp 320w, assets/web/29-airport-frequencies-640.webp 640w" sizes="250px" width="640" height="1306" alt="Airport frequencies for ATIS, tower, and ground" loading="lazy">
               </a>
               <div class="cap"><h3>Airport frequencies</h3><p>For nearby airports. One tap sends a frequency to the radio as a channel.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/34-airport-weather.jpg" data-title="Airport weather">
+                <img src="assets/web/34-airport-weather-640.webp" srcset="assets/web/34-airport-weather-320.webp 320w, assets/web/34-airport-weather-640.webp 640w" sizes="250px" width="640" height="1387" alt="Airport weather report explained in plain words" loading="lazy">
+              </a>
+              <div class="cap"><h3>Airport weather</h3><p>The newest report (METAR) in plain words. Pick a nearby airport or type a code.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/33-drones.jpg" data-title="Drones">
+                <img src="assets/web/33-drones-640.webp" srcset="assets/web/33-drones-320.webp 320w, assets/web/33-drones-640.webp 640w" sizes="250px" width="640" height="1387" alt="Two pretend drones on a map of Denver, with height, speed, and distance" loading="lazy">
+              </a>
+              <div class="cap"><h3>Drones</h3><p>Height, speed, distance, and where the pilot is. Experimental. Pretend drones shown.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/36-eastman-labs-theme.jpg" data-title="Themes">
+                <img src="assets/web/36-eastman-labs-theme-640.webp" srcset="assets/web/36-eastman-labs-theme-320.webp 320w, assets/web/36-eastman-labs-theme-640.webp 640w" sizes="250px" width="640" height="1387" alt="Appearance settings in the navy and amber Eastman Labs theme" loading="lazy">
+              </a>
+              <div class="cap"><h3>Themes</h3><p>Twelve themes, now with Eastman Labs. Map icons match the theme, or pick a quieter set.</p></div>
             </li>
               </ul>
             </div>
@@ -375,7 +396,7 @@
               <a class="phone" data-zoom href="assets/screenshots/mine-js8.jpg" data-title="JS8">
                 <img src="assets/web/mine-js8-640.webp" srcset="assets/web/mine-js8-320.webp 320w, assets/web/mine-js8-640.webp 640w" sizes="250px" width="640" height="1306" alt="JS8 screen" loading="lazy">
               </a>
-              <div class="cap"><h3>JS8</h3><p>Run Hiram's JS8 screen from the phone on an RT-950 Pro.</p></div>
+              <div class="cap"><h3>JS8</h3><p>Run Hiram's JS8 screen on an RT-950 Pro. New: JS8 on the phone itself, by sound or over a (tr)uSDX's USB cable. Experimental, not yet tried on the air.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/23-offline-maps.jpg" data-title="Offline maps">
@@ -392,7 +413,7 @@
         </ul>
         <section class="sdr" id="sdr" aria-labelledby="sdr-heading">
           <h2 id="sdr-heading">SDR receiver (experimental)</h2>
-          <p>Listen with an RTL-SDR receiver, plugged in or on your network. It can also hear APRS and show aircraft on the map. It only receives. NOAA weather, APRS, and aircraft have been heard with one real receiver, a NooElec plugged into a phone. FT8 and network receivers are still untested. If you try it, <a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/issues">tell us how it went</a>.</p>
+          <p>Listen with an RTL-SDR receiver, plugged in or on your network. It can also hear APRS, show aircraft, ships, and weather balloons on the map, and follow satellites as they pass. It only receives. NOAA weather, APRS, and aircraft have been heard with one real receiver, a NooElec plugged into a phone. Everything else here is still untested with real signals. If you try it, <a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/issues">tell us how it went</a>.</p>
           <ul class="tiles" data-gallery>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/31-sdr-receiver.jpg" data-title="Receiver">
@@ -405,6 +426,18 @@
                 <img src="assets/web/32-ft8-640.webp" srcset="assets/web/32-ft8-320.webp 320w, assets/web/32-ft8-640.webp 640w" sizes="250px" width="640" height="1306" alt="FT8 stations heard, with distances, from simulated signals" loading="lazy">
               </a>
               <div class="cap"><h3>FT8</h3><p>See who was heard on 12, 10, 6, and 2 m, and how far away. Simulated signals and example callsigns shown.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/35-satellites.jpg" data-title="Satellites">
+                <img src="assets/web/35-satellites-640.webp" srcset="assets/web/35-satellites-320.webp 320w, assets/web/35-satellites-640.webp 640w" sizes="250px" width="640" height="1387" alt="Satellite passes for Denver over the next 24 hours" loading="lazy">
+              </a>
+              <div class="cap"><h3>Satellites</h3><p>When FM ham satellites and the space station come over, and which way to point.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/37-ships.jpg" data-title="Ships">
+                <img src="assets/web/37-ships-640.webp" srcset="assets/web/37-ships-320.webp 320w, assets/web/37-ships-640.webp 540w" sizes="250px" width="540" height="1102" alt="Made-up ships on a map of San Francisco Bay" loading="lazy">
+              </a>
+              <div class="cap"><h3>Ships</h3><p>Ships and boats near the water, heard at 162 MHz. Made-up ships shown.</p></div>
             </li>
           </ul>
         </section>
@@ -422,7 +455,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="install-heading">Install</h2>
-          <p>Latest release: v0.9.73, December 29, 2026.</p>
+          <p>Latest release: v0.9.74, December 30, 2026.</p>
         </div>
         <ol class="steps">
           <li>
@@ -475,6 +508,21 @@
           <p>Ham Companion for Android. Newest first.</p>
         </div>
         <ol class="releases">
+          <li>
+            <article class="release" aria-labelledby="release-0-9-74">
+              <header class="release-head">
+                <h3 id="release-0-9-74"><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/tag/v0.9.74">v0.9.74</a></h3>
+                <time datetime="2026-12-30">December 30, 2026</time>
+              </header>
+              <ul class="ticks-list">
+                <li>Airport weather in plain words, and weather balloons from SondeHub on the map.</li>
+                <li>GMRS repeater channels, with a switch to allow transmitting on them.</li>
+                <li>The Receiver page scans a whole band instead of a short list.</li>
+                <li>Shorter map filters, map icons that match the theme, and an Eastman Labs theme.</li>
+                <li>Experimental: drones, satellite passes, ships, balloons, and 978 MHz aircraft from your own receiver, JS8 on the phone, and Winlink on HF with a (tr)uSDX. <strong>Not yet tried with real radios or signals.</strong></li>
+              </ul>
+            </article>
+          </li>
           <li>
             <article class="release" aria-labelledby="release-0-9-73">
               <header class="release-head">
@@ -584,13 +632,13 @@
             <ul>
               <li>Repeater data comes from public lists and can be old or wrong. Check before you rely on it. <strong>Do not depend on the app in an emergency.</strong></li>
               <li>Callsign, airport, and GMRS data cover the United States.</li>
-              <li>Live aircraft data is from adsb.lol and is not for flying or keeping clear of aircraft.</li>
+              <li>Live aircraft data is from adsb.lol and is not for flying or keeping clear of aircraft. The same goes for drones: many are never heard.</li>
             </ul>
           </div>
           <div>
             <h3>Still early</h3>
             <ul>
-              <li>Winlink by radio, connected packet sessions, and JS8 sending have not been confirmed on the air.</li>
+              <li>Winlink by radio or on HF, connected packet sessions, and JS8 sending have not been confirmed on the air.</li>
               <li>The SDR receiver tools are experimental. NOAA weather, APRS, and aircraft have been tried with one real receiver, and the rest is untested.</li>
               <li>WXNOW weather replies need a position beacon first.</li>
             </ul>
@@ -627,6 +675,10 @@
           <li>APRS2TAK, PocketPacket, PocketRepeater, and WABI by Bub's Garage (MIT), where used.</li>
           <li>Live aircraft data from <a href="https://www.adsb.lol/">adsb.lol</a>.</li>
           <li>wl2k-go by LA5NTA (MIT), for Winlink.</li>
+          <li>XARA (MIT), the HF modem for Winlink.</li>
+          <li>JS8Core and ft8_lib (MIT), for JS8 and FT8.</li>
+          <li>Weather balloon data from <a href="https://sondehub.org/">SondeHub</a> contributors (CC BY-SA 2.0).</li>
+          <li>Open Drone ID (Apache 2.0), used to check drone messages.</li>
         </ul>
       </section>
     </div>
