@@ -64,7 +64,7 @@
               <a class="btn" href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">View on GitHub</a>
             </p>
             <dl class="specs">
-              <div><dt>Latest release</dt><dd>v0.9.72, December 29, 2026</dd></div>
+              <div><dt>Latest release</dt><dd>v0.9.73, December 29, 2026</dd></div>
               <div><dt>Runs on</dt><dd>Android 13 or newer, 64-bit ARM</dd></div>
             </dl>
             <p class="small">Have a version before 0.9.67? <a href="#install">Uninstall it first if you install by hand</a>. Obtainium does not need an uninstall.</p>
@@ -392,7 +392,7 @@
         </ul>
         <section class="sdr" id="sdr" aria-labelledby="sdr-heading">
           <h2 id="sdr-heading">SDR receiver (experimental)</h2>
-          <p>Listen with an RTL-SDR receiver, plugged in or on your network. It can also hear APRS and show aircraft on the map. It only receives. <strong>Not yet tested with a real SDR receiver:</strong> so far it has only run with simulated signals. If you try it, <a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/issues">tell us how it went</a>.</p>
+          <p>Listen with an RTL-SDR receiver, plugged in or on your network. It can also hear APRS and show aircraft on the map. It only receives. NOAA weather, APRS, and aircraft have been heard with one real receiver, a NooElec plugged into a phone. FT8 and network receivers are still untested. If you try it, <a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/issues">tell us how it went</a>.</p>
           <ul class="tiles" data-gallery>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/31-sdr-receiver.jpg" data-title="Receiver">
@@ -422,7 +422,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="install-heading">Install</h2>
-          <p>Latest release: v0.9.72, December 29, 2026.</p>
+          <p>Latest release: v0.9.73, December 29, 2026.</p>
         </div>
         <ol class="steps">
           <li>
@@ -475,6 +475,19 @@
           <p>Ham Companion for Android. Newest first.</p>
         </div>
         <ol class="releases">
+          <li>
+            <article class="release" aria-labelledby="release-0-9-73">
+              <header class="release-head">
+                <h3 id="release-0-9-73"><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/tag/v0.9.73">v0.9.73</a></h3>
+                <time datetime="2026-12-29">December 29, 2026</time>
+              </header>
+              <ul class="ticks-list">
+                <li>The Receiver page shows APRS packets in words, with the distance to each station.</li>
+                <li>The SDR receiver keeps playing when the phone is locked.</li>
+                <li>Weak aircraft are easier to hear with a plugged-in receiver.</li>
+              </ul>
+            </article>
+          </li>
           <li>
             <article class="release" aria-labelledby="release-0-9-72">
               <header class="release-head">
@@ -578,7 +591,7 @@
             <h3>Still early</h3>
             <ul>
               <li>Winlink by radio, connected packet sessions, and JS8 sending have not been confirmed on the air.</li>
-              <li>The SDR receiver tools are experimental and have not been tested with a real SDR receiver.</li>
+              <li>The SDR receiver tools are experimental. NOAA weather, APRS, and aircraft have been tried with one real receiver, and the rest is untested.</li>
               <li>WXNOW weather replies need a position beacon first.</li>
             </ul>
           </div>
