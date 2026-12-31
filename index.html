@@ -39,7 +39,7 @@
           <li><a href="#radio">Radio</a></li>
           <li><a href="#aprs">APRS</a></li>
           <li><a href="#winlink-packet">Winlink</a></li>
-          <li><a href="#lookup">Lookup</a></li>
+          <li><a href="#lookup">Lookup and log</a></li>
           <li><a href="#hf">HF</a></li>
           <li><a href="#install">Install</a></li>
           <li><a href="#releases">Releases</a></li>
@@ -75,7 +75,7 @@
             <circle cx="300" cy="300" r="150"/><circle cx="300" cy="300" r="205"/><circle cx="300" cy="300" r="260"/><circle cx="300" cy="300" r="298" class="ticks"/>
           </svg>
           <a class="phone" data-zoom href="assets/screenshots/01-map.jpg" data-title="Station map">
-            <img src="assets/web/01-map-640.webp" srcset="assets/web/01-map-320.webp 320w, assets/web/01-map-640.webp 640w" sizes="290px" width="640" height="1306" alt="Ham Companion map of Denver with repeaters, Winlink gateways, DMR, and packet stations" fetchpriority="high">
+            <img src="assets/web/01-map-640.webp" srcset="assets/web/01-map-320.webp 320w, assets/web/01-map-640.webp 640w" sizes="290px" width="640" height="1387" alt="Ham Companion map of Denver with repeaters, Winlink gateways, DMR, and packet stations" fetchpriority="high">
           </a>
           <img class="patch" src="assets/web/logo-480.webp" width="480" height="480" alt="Eastman Labs patch: a handheld radio, a compass with a blue east arrow, and the words Eastman Labs">
         </div>
@@ -109,31 +109,43 @@
               <ul class="track" aria-label="Station map and search screenshots">
             <li>
               <a class="phone" data-zoom href="assets/screenshots/01-map.jpg" data-title="Station map">
-                <img src="assets/web/01-map-640.webp" srcset="assets/web/01-map-320.webp 320w, assets/web/01-map-640.webp 640w" sizes="250px" width="640" height="1306" alt="Map of Denver with repeaters, Winlink gateways, DMR, and packet stations" loading="lazy">
+                <img src="assets/web/01-map-640.webp" srcset="assets/web/01-map-320.webp 320w, assets/web/01-map-640.webp 640w" sizes="250px" width="640" height="1387" alt="Map of Denver with repeaters, Winlink gateways, DMR, and packet stations" loading="lazy">
               </a>
               <div class="cap"><h3>Station map</h3><p>Tap any station for frequency, offset, tone, mode and distance.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/02-map-filters.jpg" data-title="Filters">
-                <img src="assets/web/02-map-filters-640.webp" srcset="assets/web/02-map-filters-320.webp 320w, assets/web/02-map-filters-640.webp 640w" sizes="250px" width="640" height="1387" alt="Filter tiles for station types, bands, and map layers" loading="lazy">
+                <img src="assets/web/02-map-filters-640.webp" srcset="assets/web/02-map-filters-320.webp 320w, assets/web/02-map-filters-640.webp 640w" sizes="250px" width="640" height="1387" alt="Filter tiles for station types, bands, repeater modes, and map layers" loading="lazy">
               </a>
-              <div class="cap"><h3>Filters</h3><p>Stations, bands, and map layers as tiles, all on one screen.</p></div>
+              <div class="cap"><h3>Filters</h3><p>Stations, bands, digital modes, and map layers as tiles, all on one screen.</p></div>
             </li>
             <li>
-              <a class="phone" data-zoom href="assets/screenshots/04-search-1-of-8.png" data-title="Search and tune hints">
-                <img src="assets/web/04-search-1-of-8-640.webp" srcset="assets/web/04-search-1-of-8-320.webp 320w, assets/web/04-search-1-of-8-640.webp 640w" sizes="250px" width="640" height="1306" alt="Search for a callsign, showing 1 of 8 matches and station details" loading="lazy">
+              <a class="phone" data-zoom href="assets/screenshots/04-search-1-of-8.jpg" data-title="Search and tune hints">
+                <img src="assets/web/04-search-1-of-8-640.webp" srcset="assets/web/04-search-1-of-8-320.webp 320w, assets/web/04-search-1-of-8-640.webp 640w" sizes="250px" width="640" height="1387" alt="A repeater found by callsign, with its frequency, tone, and distance" loading="lazy">
               </a>
               <div class="cap"><h3>Search and tune hints</h3><p>Step through the matches. The app tells you what to tune to hear it. Searching doesn't retune your radio.</p></div>
             </li>
             <li>
+              <a class="phone" data-zoom href="assets/screenshots/42-dmr.jpg" data-title="DMR repeaters">
+                <img src="assets/web/42-dmr-640.webp" srcset="assets/web/42-dmr-320.webp 320w, assets/web/42-dmr-640.webp 640w" sizes="250px" width="640" height="1387" alt="A DMR repeater with its color code, BrandMeister status, and talkgroup" loading="lazy">
+              </a>
+              <div class="cap"><h3>DMR repeaters</h3><p>Color code, talkgroups, and whether it is on BrandMeister right now.</p></div>
+            </li>
+            <li>
               <a class="phone" data-zoom href="assets/screenshots/03-weather-radar.jpg" data-title="Weather radar">
-                <img src="assets/web/03-weather-radar-640.webp" srcset="assets/web/03-weather-radar-320.webp 320w, assets/web/03-weather-radar-640.webp 640w" sizes="250px" width="640" height="1306" alt="Weather radar drawn over the station map" loading="lazy">
+                <img src="assets/web/03-weather-radar-640.webp" srcset="assets/web/03-weather-radar-320.webp 320w, assets/web/03-weather-radar-640.webp 640w" sizes="250px" width="640" height="1387" alt="Weather radar drawn over the station map" loading="lazy">
               </a>
               <div class="cap"><h3>Weather radar</h3><p>Live NEXRAD radar right on the station map. See storms moving toward your repeater, summit or campsite.</p></div>
             </li>
             <li>
+              <a class="phone" data-zoom href="assets/screenshots/41-aircraft.jpg" data-title="Live aircraft">
+                <img src="assets/web/41-aircraft-640.webp" srcset="assets/web/41-aircraft-320.webp 320w, assets/web/41-aircraft-640.webp 640w" sizes="250px" width="640" height="1387" alt="Aircraft over Denver, with one flight's type, height, speed, and distance" loading="lazy">
+              </a>
+              <div class="cap"><h3>Live aircraft</h3><p>Flights overhead from adsb.lol, or from your own SDR receiver. Not for flying.</p></div>
+            </li>
+            <li>
               <a class="phone" data-zoom href="assets/screenshots/29-airport-frequencies.jpg" data-title="Airport frequencies">
-                <img src="assets/web/29-airport-frequencies-640.webp" srcset="assets/web/29-airport-frequencies-320.webp 320w, assets/web/29-airport-frequencies-640.webp 640w" sizes="250px" width="640" height="1306" alt="Airport frequencies for ATIS, tower, and ground" loading="lazy">
+                <img src="assets/web/29-airport-frequencies-640.webp" srcset="assets/web/29-airport-frequencies-320.webp 320w, assets/web/29-airport-frequencies-640.webp 640w" sizes="250px" width="640" height="1387" alt="Airport frequencies for ATIS, tower, and ground" loading="lazy">
               </a>
               <div class="cap"><h3>Airport frequencies</h3><p>For nearby airports. One tap sends a frequency to the radio as a channel.</p></div>
             </li>
@@ -142,6 +154,12 @@
                 <img src="assets/web/34-airport-weather-640.webp" srcset="assets/web/34-airport-weather-320.webp 320w, assets/web/34-airport-weather-640.webp 640w" sizes="250px" width="640" height="1387" alt="Airport weather report explained in plain words" loading="lazy">
               </a>
               <div class="cap"><h3>Airport weather</h3><p>The newest report (METAR) in plain words. Pick a nearby airport or type a code.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/45-balloon.jpg" data-title="Weather balloons">
+                <img src="assets/web/45-balloon-640.webp" srcset="assets/web/45-balloon-320.webp 320w, assets/web/45-balloon-640.webp 640w" sizes="250px" width="640" height="1387" alt="A weather balloon on the map with its height, readings, and predicted landing" loading="lazy">
+              </a>
+              <div class="cap"><h3>Weather balloons</h3><p>Balloons in the air now, from SondeHub, with height, readings, and where they should land.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/33-drones.jpg" data-title="Drones">
@@ -167,21 +185,21 @@
               <ul class="track" aria-label="Line of sight and coverage screenshots">
             <li>
               <a class="phone" data-zoom href="assets/screenshots/05-line-of-sight.jpg" data-title="Line of sight">
-                <img src="assets/web/05-line-of-sight-640.webp" srcset="assets/web/05-line-of-sight-320.webp 320w, assets/web/05-line-of-sight-640.webp 640w" sizes="250px" width="640" height="1306" alt="Line of sight profile between the operator and a repeater" loading="lazy">
+                <img src="assets/web/05-line-of-sight-640.webp" srcset="assets/web/05-line-of-sight-320.webp 320w, assets/web/05-line-of-sight-640.webp 640w" sizes="250px" width="640" height="1387" alt="Line of sight profile between the operator and a repeater" loading="lazy">
               </a>
               <div class="cap"><h3>Line of sight</h3><p>Terrain profile between you and the station. See what ridge is in the way before you key up.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/07-coverage.jpg" data-title="Coverage">
-                <img src="assets/web/07-coverage-640.webp" srcset="assets/web/07-coverage-320.webp 320w, assets/web/07-coverage-640.webp 640w" sizes="250px" width="640" height="1306" alt="Estimated repeater coverage shaded on the map" loading="lazy">
+                <img src="assets/web/07-coverage-640.webp" srcset="assets/web/07-coverage-320.webp 320w, assets/web/07-coverage-640.webp 640w" sizes="250px" width="640" height="1387" alt="Estimated repeater coverage shaded on the map" loading="lazy">
               </a>
               <div class="cap"><h3>Coverage</h3><p>Estimated footprint for handheld, car or home station. Pick the repeater that actually covers where you'll be.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/06-3d-terrain.jpg" data-title="3D terrain">
-                <img src="assets/web/06-3d-terrain-640.webp" srcset="assets/web/06-3d-terrain-320.webp 320w, assets/web/06-3d-terrain-640.webp 640w" sizes="250px" width="640" height="1282" alt="3D terrain with the sight line drawn across it" loading="lazy">
+                <img src="assets/web/06-3d-terrain-640.webp" srcset="assets/web/06-3d-terrain-320.webp 320w, assets/web/06-3d-terrain-640.webp 640w" sizes="250px" width="640" height="1387" alt="3D terrain with the sight line drawn across it" loading="lazy">
               </a>
-              <div class="cap"><h3>3D terrain</h3><p>Tilt into 3D terrain to read ridges and valleys.</p></div>
+              <div class="cap"><h3>3D terrain</h3><p>Tilt into 3D terrain to read ridges and valleys. A compass shows which way you are looking.</p></div>
             </li>
               </ul>
             </div>
@@ -195,13 +213,13 @@
               <ul class="track" aria-label="Trip planner screenshots">
             <li>
               <a class="phone" data-zoom href="assets/screenshots/08-trip.jpg" data-title="Trip planner">
-                <img src="assets/web/08-trip-640.webp" srcset="assets/web/08-trip-320.webp 320w, assets/web/08-trip-640.webp 640w" sizes="250px" width="640" height="1306" alt="Trip planner listing repeaters along a route" loading="lazy">
+                <img src="assets/web/08-trip-640.webp" srcset="assets/web/08-trip-320.webp 320w, assets/web/08-trip-640.webp 640w" sizes="250px" width="640" height="1387" alt="Trip planner listing repeaters along a route" loading="lazy">
               </a>
               <div class="cap"><h3>Trip planner</h3><p>Pick a destination, get stations along the way. Filter by service and band for the trip.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/09-trip-on-map.jpg" data-title="Trip on the map">
-                <img src="assets/web/09-trip-on-map-640.webp" srcset="assets/web/09-trip-on-map-320.webp 320w, assets/web/09-trip-on-map-640.webp 640w" sizes="250px" width="640" height="1306" alt="Route on the map with repeaters along it" loading="lazy">
+                <img src="assets/web/09-trip-on-map-640.webp" srcset="assets/web/09-trip-on-map-320.webp 320w, assets/web/09-trip-on-map-640.webp 640w" sizes="250px" width="640" height="1387" alt="Route on the map with repeaters along it" loading="lazy">
               </a>
               <div class="cap"><h3>Trip on the map</h3><p>Route with repeaters plotted along it. Send the list straight to the radio as channels.</p></div>
             </li>
@@ -222,7 +240,7 @@
             </ul>
           </div>
           <a class="phone phone-cut" data-zoom href="assets/screenshots/25-my-repeaters.jpg" data-title="My repeaters">
-            <img src="assets/web/25-my-repeaters-640.webp" srcset="assets/web/25-my-repeaters-320.webp 320w, assets/web/25-my-repeaters-640.webp 640w" sizes="250px" width="640" height="1306" alt="My repeaters screen: take a photo, use a photo or screenshot, type it in, or import a list" loading="lazy">
+            <img src="assets/web/25-my-repeaters-640.webp" srcset="assets/web/25-my-repeaters-320.webp 320w, assets/web/25-my-repeaters-640.webp 640w" sizes="250px" width="640" height="1387" alt="My repeaters screen: take a photo, use a photo or screenshot, type it in, or import a list" loading="lazy">
           </a>
         </section>
       </div>
@@ -254,9 +272,15 @@
           <ul class="track" aria-label="Radio programming screenshots">
             <li>
               <a class="phone" data-zoom href="assets/screenshots/10-radio-channels.jpg" data-title="Channels">
-                <img src="assets/web/10-radio-channels-640.webp" srcset="assets/web/10-radio-channels-320.webp 320w, assets/web/10-radio-channels-640.webp 640w" sizes="250px" width="640" height="1306" alt="Channels read from a radio, in groups" loading="lazy">
+                <img src="assets/web/10-radio-channels-640.webp" srcset="assets/web/10-radio-channels-320.webp 320w, assets/web/10-radio-channels-640.webp 640w" sizes="250px" width="640" height="1387" alt="Channels read from a radio, in groups" loading="lazy">
               </a>
               <div class="cap"><h3>Channels</h3><p>Read and write the radio's channels, in groups.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/43-named-radios.jpg" data-title="Your radios">
+                <img src="assets/web/43-named-radios-640.webp" srcset="assets/web/43-named-radios-320.webp 320w, assets/web/43-named-radios-640.webp 640w" sizes="250px" width="640" height="1387" alt="Menu of saved radios with their own names" loading="lazy">
+              </a>
+              <div class="cap"><h3>Your radios</h3><p>Save each radio under its own name and switch between them.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/11-add-channels.jpg" data-title="Add nearby">
@@ -288,19 +312,19 @@
             <ul class="track" aria-label="APRS screenshots">
             <li>
               <a class="phone" data-zoom href="assets/screenshots/13-aprs.jpg" data-title="Heard stations">
-                <img src="assets/web/13-aprs-640.webp" srcset="assets/web/13-aprs-320.webp 320w, assets/web/13-aprs-640.webp 640w" sizes="250px" width="640" height="1306" alt="Stations heard on APRS" loading="lazy">
+                <img src="assets/web/13-aprs-640.webp" srcset="assets/web/13-aprs-320.webp 320w, assets/web/13-aprs-640.webp 640w" sizes="250px" width="640" height="1387" alt="Stations heard on APRS" loading="lazy">
               </a>
               <div class="cap"><h3>Heard stations</h3><p>Live APRS stations around you, on RF via the radio or via internet. Position, distance and last heard at a glance.</p></div>
             </li>
             <li>
-              <a class="phone" data-zoom href="assets/screenshots/14-aprs-send.png" data-title="Send a message">
-                <img src="assets/web/14-aprs-send-640.webp" srcset="assets/web/14-aprs-send-320.webp 320w, assets/web/14-aprs-send-640.webp 640w" sizes="250px" width="640" height="1306" alt="Sending an APRS message" loading="lazy">
+              <a class="phone" data-zoom href="assets/screenshots/14-aprs-send.jpg" data-title="Send a message">
+                <img src="assets/web/14-aprs-send-640.webp" srcset="assets/web/14-aprs-send-320.webp 320w, assets/web/14-aprs-send-640.webp 640w" sizes="250px" width="640" height="1387" alt="Sending an APRS message" loading="lazy">
               </a>
               <div class="cap"><h3>Send a message</h3><p>The digipeater hint shows the nearest digi your radio has heard. Text a phone by SMS gateway, aliases supported. Winlink by APRS: login, list, read, reply.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/28-aprs-settings.jpg" data-title="APRS settings">
-                <img src="assets/web/28-aprs-settings-640.webp" srcset="assets/web/28-aprs-settings-320.webp 320w, assets/web/28-aprs-settings-640.webp 640w" sizes="250px" width="640" height="1306" alt="APRS settings for callsign, SSID, and listening area" loading="lazy">
+                <img src="assets/web/28-aprs-settings-640.webp" srcset="assets/web/28-aprs-settings-320.webp 320w, assets/web/28-aprs-settings-640.webp 640w" sizes="250px" width="640" height="1387" alt="APRS settings for callsign, SSID, and listening area" loading="lazy">
               </a>
               <div class="cap"><h3>APRS settings</h3><p>Callsign and SSID per radio. Internet area radius, heard-station retention, message sounds.</p></div>
             </li>
@@ -318,19 +342,19 @@
             <ul class="track" aria-label="Winlink and packet screenshots">
             <li>
               <a class="phone" data-zoom href="assets/screenshots/15-winlink.jpg" data-title="Winlink">
-                <img src="assets/web/15-winlink-640.webp" srcset="assets/web/15-winlink-320.webp 320w, assets/web/15-winlink-640.webp 640w" sizes="250px" width="640" height="1306" alt="Winlink inbox and nearby gateways" loading="lazy">
+                <img src="assets/web/15-winlink-640.webp" srcset="assets/web/15-winlink-320.webp 320w, assets/web/15-winlink-640.webp 640w" sizes="250px" width="640" height="1387" alt="Winlink inbox and nearby gateways" loading="lazy">
               </a>
               <div class="cap"><h3>Winlink</h3><p>Inbox, outbox, and nearby gateways. Connect by internet or over RF through the radio.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/16-winlink-message.jpg" data-title="Winlink message">
-                <img src="assets/web/16-winlink-message-640.webp" srcset="assets/web/16-winlink-message-320.webp 320w, assets/web/16-winlink-message-640.webp 640w" sizes="250px" width="640" height="1306" alt="Reading a Winlink message" loading="lazy">
+                <img src="assets/web/16-winlink-message-640.webp" srcset="assets/web/16-winlink-message-320.webp 320w, assets/web/16-winlink-message-640.webp 640w" sizes="250px" width="640" height="1387" alt="Reading a Winlink message" loading="lazy">
               </a>
               <div class="cap"><h3>Winlink message</h3><p>Full message view with Reply and APRS message options. Net check-ins from the field, no laptop.</p></div>
             </li>
             <li>
-              <a class="phone" data-zoom href="assets/screenshots/19-packet-terminal.png" data-title="Packet terminal">
-                <img src="assets/web/19-packet-terminal-640.webp" srcset="assets/web/19-packet-terminal-320.webp 320w, assets/web/19-packet-terminal-640.webp 640w" sizes="250px" width="640" height="789" alt="Packet terminal ready to connect" loading="lazy">
+              <a class="phone" data-zoom href="assets/screenshots/19-packet-terminal.jpg" data-title="Packet terminal">
+                <img src="assets/web/19-packet-terminal-640.webp" srcset="assets/web/19-packet-terminal-320.webp 320w, assets/web/19-packet-terminal-640.webp 640w" sizes="250px" width="640" height="1387" alt="Packet terminal ready to connect" loading="lazy">
               </a>
               <div class="cap"><h3>Packet terminal</h3><p>Connect to VHF nodes and BBSes over Bluetooth KISS (UV-Pro). Saved routes, session view, type-and-send terminal.</p></div>
             </li>
@@ -345,12 +369,13 @@
       <div class="wrap split split-flip">
         <div class="split-text">
           <h2 id="lookup-heading">Lookup and log</h2>
-          <p class="lead">Offline data that stays current.</p>
+          <p class="lead">Look up a callsign, log the contact, and see it on a map. Example contacts shown.</p>
           <ul class="ticks-list">
             <li>Offline FCC callsign data.</li>
             <li>Contact log with signal reports such as <span class="nowrap">5-5</span>, 599, or <span class="nowrap">-12</span>.</li>
             <li>ADIF export for other logging programs.</li>
             <li>Contact map showing logged contacts with lines and distances.</li>
+            <li>POTA parks and SOTA summits, theirs or yours. Finding a park or summit needs internet.</li>
             <li>Station data sources, refreshable, and usable offline after download.</li>
           </ul>
         </div>
@@ -358,27 +383,39 @@
           <ul class="track" aria-label="Lookup and log screenshots">
             <li>
               <a class="phone" data-zoom href="assets/screenshots/17-callsign-lookup.jpg" data-title="Callsign lookup">
-                <img src="assets/web/17-callsign-lookup-640.webp" srcset="assets/web/17-callsign-lookup-320.webp 320w, assets/web/17-callsign-lookup-640.webp 640w" sizes="250px" width="640" height="1306" alt="Looking up a US callsign from offline FCC data" loading="lazy">
+                <img src="assets/web/17-callsign-lookup-640.webp" srcset="assets/web/17-callsign-lookup-320.webp 320w, assets/web/17-callsign-lookup-640.webp 640w" sizes="250px" width="640" height="1387" alt="Looking up a US callsign from offline FCC data" loading="lazy">
               </a>
               <div class="cap"><h3>Callsign lookup</h3><p>FCC callsign data is included with each release.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/18-contact-log.jpg" data-title="Contact log">
-                <img src="assets/web/18-contact-log-640.webp" srcset="assets/web/18-contact-log-320.webp 320w, assets/web/18-contact-log-640.webp 640w" sizes="250px" width="640" height="1306" alt="Contact log" loading="lazy">
+                <img src="assets/web/18-contact-log-640.webp" srcset="assets/web/18-contact-log-320.webp 320w, assets/web/18-contact-log-640.webp 640w" sizes="250px" width="640" height="1387" alt="Contact log" loading="lazy">
               </a>
-              <div class="cap"><h3>Contact log</h3><p>Log contacts with grid, frequency, time and signal reports.</p></div>
+              <div class="cap"><h3>Contact log</h3><p>Grid, frequency, time, signal reports, park or summit, and distance.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/39-contact-map.jpg" data-title="Contact map">
+                <img src="assets/web/39-contact-map-640.webp" srcset="assets/web/39-contact-map-320.webp 320w, assets/web/39-contact-map-640.webp 640w" sizes="250px" width="640" height="1387" alt="Map of the US with curved lines from Denver to seven logged contacts" loading="lazy">
+              </a>
+              <div class="cap"><h3>Contact map</h3><p>Every contact on a map, with curved lines and distances. It names your farthest one.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/40-park-summit.jpg" data-title="Parks and summits">
+                <img src="assets/web/40-park-summit-640.webp" srcset="assets/web/40-park-summit-320.webp 320w, assets/web/40-park-summit-640.webp 640w" sizes="250px" width="640" height="1387" alt="New contact form with a POTA park number filled in" loading="lazy">
+              </a>
+              <div class="cap"><h3>Parks and summits</h3><p>Type a POTA park or SOTA summit number. The app finds its name and grid square, so the contact lands in the right place.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/27-callsign-data.jpg" data-title="Callsign data">
-                <img src="assets/web/27-callsign-data-640.webp" srcset="assets/web/27-callsign-data-320.webp 320w, assets/web/27-callsign-data-640.webp 640w" sizes="250px" width="640" height="1306" alt="Callsign data and updates" loading="lazy">
+                <img src="assets/web/27-callsign-data-640.webp" srcset="assets/web/27-callsign-data-320.webp 320w, assets/web/27-callsign-data-640.webp 640w" sizes="250px" width="640" height="1387" alt="Callsign data and updates" loading="lazy">
               </a>
               <div class="cap"><h3>Callsign data</h3><p>Daily updates, about 0.5 MB, when you have internet.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/24-station-data.jpg" data-title="Station data">
-                <img src="assets/web/24-station-data-640.webp" srcset="assets/web/24-station-data-320.webp 320w, assets/web/24-station-data-640.webp 640w" sizes="250px" width="640" height="1306" alt="Station data sources and dates" loading="lazy">
+                <img src="assets/web/24-station-data-640.webp" srcset="assets/web/24-station-data-320.webp 320w, assets/web/24-station-data-640.webp 640w" sizes="250px" width="640" height="1387" alt="Station data sources and dates" loading="lazy">
               </a>
-              <div class="cap"><h3>Station data</h3><p>Six sources: FAA NASR airports, aprs-is, hearham, tprfn, winlink, ww2bsa. Refresh on demand.</p></div>
+              <div class="cap"><h3>Station data</h3><p>Seven sources: FAA airports, APRS-IS, BrandMeister, hearham, TPRFN, Winlink, and WW2BSA. Refresh on demand.</p></div>
             </li>
           </ul>
         </div>
@@ -391,25 +428,25 @@
         <ul class="tiles" data-gallery>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/22-hf-conditions.jpg" data-title="HF conditions">
-                <img src="assets/web/22-hf-conditions-640.webp" srcset="assets/web/22-hf-conditions-320.webp 320w, assets/web/22-hf-conditions-640.webp 640w" sizes="250px" width="640" height="1306" alt="HF band conditions and space weather" loading="lazy">
+                <img src="assets/web/22-hf-conditions-640.webp" srcset="assets/web/22-hf-conditions-320.webp 320w, assets/web/22-hf-conditions-640.webp 640w" sizes="250px" width="640" height="1387" alt="HF band conditions and space weather" loading="lazy">
               </a>
               <div class="cap"><h3>HF conditions</h3><p>HF band ratings with SFI, Kp and X-ray. Check before you call CQ.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/mine-js8.jpg" data-title="JS8">
-                <img src="assets/web/mine-js8-640.webp" srcset="assets/web/mine-js8-320.webp 320w, assets/web/mine-js8-640.webp 640w" sizes="250px" width="640" height="1306" alt="JS8 screen" loading="lazy">
+                <img src="assets/web/mine-js8-640.webp" srcset="assets/web/mine-js8-320.webp 320w, assets/web/mine-js8-640.webp 640w" sizes="250px" width="640" height="1387" alt="JS8 screen" loading="lazy">
               </a>
               <div class="cap"><h3>JS8</h3><p>Run Hiram's JS8 screen on an RT-950 Pro. New: JS8 on the phone itself, by sound or over a (tr)uSDX's USB cable. Experimental, not yet tried on the air.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/23-offline-maps.jpg" data-title="Offline maps">
-                <img src="assets/web/23-offline-maps-640.webp" srcset="assets/web/23-offline-maps-320.webp 320w, assets/web/23-offline-maps-640.webp 640w" sizes="250px" width="640" height="1306" alt="Saved and imported offline maps" loading="lazy">
+                <img src="assets/web/23-offline-maps-640.webp" srcset="assets/web/23-offline-maps-320.webp 320w, assets/web/23-offline-maps-640.webp 640w" sizes="250px" width="640" height="1387" alt="Saved and imported offline maps" loading="lazy">
               </a>
               <div class="cap"><h3>Offline maps</h3><p>Save map areas for no-service country. Import .mbtiles and topo maps from the free T.REX Map Server.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/26-atak.jpg" data-title="ATAK">
-                <img src="assets/web/26-atak-640.webp" srcset="assets/web/26-atak-320.webp 320w, assets/web/26-atak-640.webp 640w" sizes="250px" width="640" height="1306" alt="Sharing stations with ATAK" loading="lazy">
+                <img src="assets/web/26-atak-640.webp" srcset="assets/web/26-atak-320.webp 320w, assets/web/26-atak-640.webp 640w" sizes="250px" width="640" height="1387" alt="Sharing stations with ATAK" loading="lazy">
               </a>
               <div class="cap"><h3>ATAK</h3><p>Share heard stations and repeaters to ATAK. Your radio picture on the team map.</p></div>
             </li>
@@ -420,7 +457,7 @@
           <ul class="tiles" data-gallery>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/38-listen.jpg" data-title="Listen">
-                <img src="assets/web/38-listen-640.webp" srcset="assets/web/38-listen-320.webp 320w, assets/web/38-listen-640.webp 540w" sizes="250px" width="540" height="1170" alt="Listen page with a button for each thing the receiver can hear" loading="lazy">
+                <img src="assets/web/38-listen-640.webp" srcset="assets/web/38-listen-320.webp 320w, assets/web/38-listen-640.webp 640w" sizes="250px" width="640" height="1387" alt="Listen page with a button for each thing the receiver can hear" loading="lazy">
               </a>
               <div class="cap"><h3>Listen</h3><p>A button for each thing you can hear. One tap tunes and starts.</p></div>
             </li>
@@ -441,6 +478,12 @@
                 <img src="assets/web/35-satellites-640.webp" srcset="assets/web/35-satellites-320.webp 320w, assets/web/35-satellites-640.webp 640w" sizes="250px" width="640" height="1387" alt="Satellite passes for Denver over the next 24 hours" loading="lazy">
               </a>
               <div class="cap"><h3>Satellites</h3><p>When FM ham satellites and the space station come over, and which way to point.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/44-sstv.jpg" data-title="SSTV pictures">
+                <img src="assets/web/44-sstv-640.webp" srcset="assets/web/44-sstv-320.webp 320w, assets/web/44-sstv-640.webp 640w" sizes="250px" width="640" height="1387" alt="A test picture coming in line by line on the receiver page" loading="lazy">
+              </a>
+              <div class="cap"><h3>SSTV pictures</h3><p>Pictures sent by radio, drawn as they arrive. Experimental. Simulated signal shown.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/37-ships.jpg" data-title="Ships">
@@ -712,6 +755,7 @@
           <li>Radar NEXRAD, Iowa State University (IEM).</li>
           <li>APRS2TAK, PocketPacket, PocketRepeater, and WABI by Bub's Garage (MIT), where used.</li>
           <li>Live aircraft data from <a href="https://www.adsb.lol/">adsb.lol</a>.</li>
+          <li>Park names from <a href="https://pota.app/">Parks on the Air</a>, summit names from <a href="https://www.sota.org.uk/">Summits on the Air</a>.</li>
           <li>wl2k-go by LA5NTA (MIT), for Winlink.</li>
           <li>XARA (MIT), the HF modem for Winlink.</li>
           <li>JS8Core and ft8_lib (MIT), for JS8 and FT8.</li>
