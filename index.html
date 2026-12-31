@@ -64,7 +64,7 @@
               <a class="btn" href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">View on GitHub</a>
             </p>
             <dl class="specs">
-              <div><dt>Latest release</dt><dd>v0.9.75, December 30, 2026</dd></div>
+              <div><dt>Latest release</dt><dd>v0.9.76, December 30, 2026</dd></div>
               <div><dt>Runs on</dt><dd>Android 13 or newer, 64-bit ARM</dd></div>
             </dl>
             <p class="small">Have a version before 0.9.67? <a href="#install">Uninstall it first if you install by hand</a>. Obtainium does not need an uninstall.</p>
@@ -93,7 +93,8 @@
             <div class="panel-text">
               <h3>Stations and search</h3>
               <ul class="ticks-list">
-                <li>Filters by service and band.</li>
+                <li>Filters by service, band, and digital mode: Fusion, D-STAR, P25, NXDN, and M17.</li>
+                <li>DMR repeaters with color codes and talkgroups, and a check of whether one is on BrandMeister now.</li>
                 <li>Search by callsign, town, or frequency, with tune hints.</li>
                 <li>Weather radar from NEXRAD.</li>
                 <li>Airport ATIS, tower, and ground frequencies. AM receive only.</li>
@@ -231,10 +232,11 @@
       <div class="wrap split">
         <div class="split-text">
           <h2 id="radio-heading">Radio programming</h2>
-          <p class="lead">Read the radio over Bluetooth, add channels from the map or nearby, and write them back. No cable, no CPS.</p>
+          <p class="lead">Read the radio over Bluetooth, add channels from the map or nearby, and write them back. No cable, no CPS for most radios.</p>
           <ul class="ticks-list">
             <li>Every write is backed up first and checked afterwards.</li>
             <li>Channel sets and CSV import.</li>
+            <li>Name each radio, even several of the same model.</li>
           </ul>
           <table class="radios">
             <caption>Radios it works with</caption>
@@ -243,6 +245,7 @@
               <tr><th scope="row">BTECH UV-Pro</th><td>Stock</td><td>APRS and packet KISS</td></tr>
               <tr><th scope="row">Baofeng UV-5R Mini</th><td>Stock or HRL (WABI)</td><td></td></tr>
               <tr><th scope="row">Radtel RT-950 Pro</th><td>Stock, Ferrite, or Hiram</td><td>JS8 with Hiram</td></tr>
+              <tr><th scope="row">Baofeng DM-32UV</th><td>RadioFoundry. Stock and WaveX are untested</td><td>Reading only, by cable</td></tr>
             </tbody>
           </table>
           <p class="caution">Some radio features have not been confirmed on the air. The <a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">repository</a> radio guide lists what works on each radio.</p>
@@ -257,13 +260,13 @@
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/11-add-channels.jpg" data-title="Add nearby">
-                <img src="assets/web/11-add-channels-640.webp" srcset="assets/web/11-add-channels-320.webp 320w, assets/web/11-add-channels-640.webp 640w" sizes="250px" width="640" height="1306" alt="Adding nearby channels by type, band, and distance" loading="lazy">
+                <img src="assets/web/11-add-channels-640.webp" srcset="assets/web/11-add-channels-320.webp 320w, assets/web/11-add-channels-640.webp 540w" sizes="250px" width="540" height="1170" alt="Adding nearby channels by type, band, and distance" loading="lazy">
               </a>
               <div class="cap"><h3>Add nearby</h3><p>Nearest repeaters, GMRS, Winlink, DMR or packet within a radius you set. By your location, map center, or a dropped pin.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/12-channel-sets.jpg" data-title="Channel sets">
-                <img src="assets/web/12-channel-sets-640.webp" srcset="assets/web/12-channel-sets-320.webp 320w, assets/web/12-channel-sets-640.webp 640w" sizes="250px" width="640" height="1306" alt="Ready-made channel sets" loading="lazy">
+                <img src="assets/web/12-channel-sets-640.webp" srcset="assets/web/12-channel-sets-320.webp 320w, assets/web/12-channel-sets-640.webp 540w" sizes="250px" width="540" height="1170" alt="Ready-made channel sets" loading="lazy">
               </a>
               <div class="cap"><h3>Channel sets</h3><p>Ham calling, NOAA weather, MURS, FRS/GMRS, marine, public safety interop. Receive only where required.</p></div>
             </li>
@@ -412,12 +415,18 @@
             </li>
         </ul>
         <section class="sdr" id="sdr" aria-labelledby="sdr-heading">
-          <h2 id="sdr-heading">SDR receiver (experimental)</h2>
-          <p>Listen with an RTL-SDR receiver, plugged in or on your network. It can also hear APRS, show aircraft, ships, and weather balloons on the map, and follow satellites as they pass. It only receives. NOAA weather, APRS, and aircraft have been heard with one real receiver, a NooElec plugged into a phone. Everything else here is still untested with real signals. If you try it, <a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/issues">tell us how it went</a>.</p>
+          <h2 id="sdr-heading">SDR receiver</h2>
+          <p>Listen with an RTL-SDR receiver, plugged in or on your network. It can also hear APRS, show aircraft, ships, and weather balloons on the map, draw SSTV pictures, and follow satellites as they pass. It only receives. NOAA weather, APRS, and aircraft have been heard with one real receiver, a NooElec plugged into a phone. Everything else here is experimental and still untested with real signals. If you try it, <a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/issues">tell us how it went</a>.</p>
           <ul class="tiles" data-gallery>
             <li>
+              <a class="phone" data-zoom href="assets/screenshots/38-listen.jpg" data-title="Listen">
+                <img src="assets/web/38-listen-640.webp" srcset="assets/web/38-listen-320.webp 320w, assets/web/38-listen-640.webp 540w" sizes="250px" width="540" height="1170" alt="Listen page with a button for each thing the receiver can hear" loading="lazy">
+              </a>
+              <div class="cap"><h3>Listen</h3><p>A button for each thing you can hear. One tap tunes and starts.</p></div>
+            </li>
+            <li>
               <a class="phone" data-zoom href="assets/screenshots/31-sdr-receiver.jpg" data-title="Receiver">
-                <img src="assets/web/31-sdr-receiver-640.webp" srcset="assets/web/31-sdr-receiver-320.webp 320w, assets/web/31-sdr-receiver-640.webp 640w" sizes="250px" width="640" height="1306" alt="Receiver tuned to a weather channel, with a simulated signal" loading="lazy">
+                <img src="assets/web/31-sdr-receiver-640.webp" srcset="assets/web/31-sdr-receiver-320.webp 320w, assets/web/31-sdr-receiver-640.webp 540w" sizes="250px" width="540" height="1170" alt="Receiver tuned to a weather channel, with a simulated signal" loading="lazy">
               </a>
               <div class="cap"><h3>Receiver</h3><p>FM, AM, SSB, and broadcast FM, with a signal picture. Simulated signal shown.</p></div>
             </li>
@@ -455,7 +464,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="install-heading">Install</h2>
-          <p>Latest release: v0.9.75, December 30, 2026.</p>
+          <p>Latest release: v0.9.76, December 30, 2026.</p>
         </div>
         <ol class="steps">
           <li>
@@ -508,6 +517,23 @@
           <p>Ham Companion for Android. Newest first.</p>
         </div>
         <ol class="releases">
+          <li>
+            <article class="release" aria-labelledby="release-0-9-76">
+              <header class="release-head">
+                <h3 id="release-0-9-76"><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/tag/v0.9.76">v0.9.76</a></h3>
+                <time datetime="2026-12-30">December 30, 2026</time>
+              </header>
+              <ul class="ticks-list">
+                <li>Digital repeaters show their modes, with a filter for Fusion, D-STAR, P25, NXDN, and M17.</li>
+                <li>More DMR repeaters from BrandMeister, with a check of status and talkgroups.</li>
+                <li>Name your radios, and save several groups in one preset.</li>
+                <li>Faster reading and writing for the UV-5R Mini and RT-950 Pro.</li>
+                <li>Read the Baofeng DM-32UV over its programming cable.</li>
+                <li>A Listen page with a button for each thing the receiver can hear.</li>
+                <li>Experimental: SSTV pictures. <strong>Not yet tried with a real picture.</strong></li>
+              </ul>
+            </article>
+          </li>
           <li>
             <article class="release" aria-labelledby="release-0-9-75">
               <header class="release-head">
@@ -651,7 +677,7 @@
             <h3>Still early</h3>
             <ul>
               <li>Winlink by radio or on HF, connected packet sessions, and JS8 sending have not been confirmed on the air.</li>
-              <li>The SDR receiver tools are experimental. NOAA weather, APRS, and aircraft have been tried with one real receiver, and the rest is untested.</li>
+              <li>In the SDR receiver tools, NOAA weather, APRS, and aircraft on 1090 MHz have been tried with one real receiver. The rest is experimental and untested.</li>
               <li>WXNOW weather replies need a position beacon first.</li>
             </ul>
           </div>
