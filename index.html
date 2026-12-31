@@ -97,7 +97,7 @@
               <ul class="ticks-list">
                 <li>Filters by service, band, and digital mode: Fusion, D-STAR, P25, NXDN, and M17.</li>
                 <li>DMR repeaters with color codes and talkgroups, and a check of whether one is on BrandMeister now.</li>
-                <li>Star a station to keep it as a favorite, and show only those.</li>
+                <li>Favorites: tap the star on a station's card, then use Favorites only in the map filters to show just those.</li>
                 <li>Search by callsign, town, or frequency, with tune hints.</li>
                 <li>Every repeater at a shared spot, listed under "Also at this spot". Missing FM receive tones are called out.</li>
               </ul>
@@ -168,7 +168,7 @@
           <section class="tab-panel" id="map-trip">
             <div class="panel-text">
               <h3>Trip planner</h3>
-              <p>Find stations along a route, in driving order, and send them to the radio.</p>
+              <p>Find stations along a route with several stops, in driving order, up to 300 stations, and send them to the radio. Look for repeaters, digital repeaters, DMR, GMRS, Winlink, packet, APRS, and airports.</p>
               <ul class="ticks-list">
                 <li>Add several stops, then move or remove them. Changing stops needs internet. Saved trips open offline.</li>
                 <li>Look for FM, digital, DMR, and GMRS repeaters, Winlink, packet BBSes, APRS, and airports, on 2 m, 1.25 m, and 70 cm.</li>
@@ -311,7 +311,7 @@
             <li>Every write is backed up first and checked afterwards.</li>
             <li>Channel sets and CSV import.</li>
             <li>Name each radio, even several of the same model.</li>
-            <li>DMR channels with their talkgroups on a DM-32UV with RadioFoundry.</li>
+            <li>On a DM-32UV with RadioFoundry firmware, see what uses each talkgroup and delete those nothing uses.</li>
           </ul>
           <table class="radios">
             <caption>Radios it works with</caption>
@@ -320,7 +320,7 @@
               <tr><th scope="row">BTECH UV-Pro</th><td>Stock</td><td>APRS and packet KISS</td></tr>
               <tr><th scope="row">Baofeng UV-5R Mini</th><td>Stock or HRL (WABI)</td><td></td></tr>
               <tr><th scope="row">Radtel RT-950 Pro</th><td>Stock, Ferrite, or Hiram</td><td>JS8 with Hiram</td></tr>
-              <tr><th scope="row">Baofeng DM-32UV</th><td>RadioFoundry. Stock and WaveX are untested</td><td>By cable. FM and DMR channels and talkgroups. Writing needs RadioFoundry</td></tr>
+              <tr><th scope="row">Baofeng DM-32UV</th><td>RadioFoundry. Stock and WaveX are untested</td><td>Read and write, by cable. Writing needs RadioFoundry firmware</td></tr>
             </tbody>
           </table>
           <p class="caution">Some radio features have not been confirmed on the air. The <a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">repository</a> radio guide lists what works on each radio.</p>
@@ -618,12 +618,13 @@
                 <time datetime="2026-12-30">December 30, 2026</time>
               </header>
               <ul class="ticks-list">
-                <li>Write FM and DMR channels to a Baofeng DM-32UV with RadioFoundry, and manage its talkgroups.</li>
-                <li>Favorite stations, with a filter to show only those.</li>
-                <li>Trips with several stops, up to 300 stations, and more kinds of them.</li>
-                <li>The Radio tab notices when a radio is switched off. <strong>Not yet tried on real radios.</strong></li>
-                <li>Editing a receive-only channel keeps it receive only.</li>
-                <li>Corrects 97 repeaters that the public list gives a wrong offset, and writes about 100 others as receive only.</li>
+                <li>Write channels to a Baofeng DM-32UV with RadioFoundry firmware: add, edit, and delete FM and DMR channels over the programming cable. The app saves a backup first and reads everything back to check it.</li>
+                <li>DMR repeaters from the map, Add channels, and trips add one channel per talkgroup, automatically adding talkgroups the radio doesn't have yet.</li>
+                <li>Talkgroups: see what uses each one, and delete those nothing uses.</li>
+                <li>Favorites: star a station, and show only favorites in the map filters.</li>
+                <li>Trips can have several stops, up to 300 stations, and more kinds: digital repeaters, DMR, GMRS, Winlink, packet, APRS, and airports.</li>
+                <li>While the Radio tab is open, the app hides channels when a radio stops answering and brings them back when it returns.</li>
+                <li>Baofeng's own firmware and WaveX on the DM-32UV are still reading only, and untested.</li>
               </ul>
             </article>
           </li>
@@ -788,6 +789,7 @@
             <ul>
               <li>Winlink by radio or on HF, connected packet sessions, and JS8 sending have not been confirmed on the air.</li>
               <li>In the SDR receiver tools, NOAA weather, APRS, and aircraft on 1090 MHz have been tried with one real receiver. The rest is experimental and untested.</li>
+              <li>Not tried on real radios yet: a DMR call on a channel the app added; moving channels, filling a zone, or restoring a backup on the DM-32UV; and noticing that a radio is switched off. DM-32UV writing was tested one channel at a time on one radio.</li>
               <li>WXNOW weather replies need a position beacon first.</li>
             </ul>
           </div>
