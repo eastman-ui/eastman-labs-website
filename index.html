@@ -66,7 +66,7 @@
               <a class="btn" href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">View on GitHub</a>
             </p>
             <dl class="specs">
-              <div><dt>Latest release</dt><dd>v0.9.79, December 31, 2026</dd></div>
+              <div><dt>Latest release</dt><dd>v0.9.80, December 31, 2026</dd></div>
               <div><dt>Runs on</dt><dd>Android 13 or newer, 64-bit ARM</dd></div>
             </dl>
             <p class="small">Have a version before 0.9.67? <a href="#install">Uninstall it first if you install by hand</a>. Obtainium does not need an uninstall.</p>
@@ -99,6 +99,8 @@
                 <li>DMR repeaters with color codes and talkgroups, and a check of whether one is on BrandMeister now.</li>
                 <li>Favorites: tap the star on a station's card, then use Favorites only in the map filters to show just those.</li>
                 <li>Search by callsign, town, or frequency, with tune hints.</li>
+                <li>USGS topo maps, trails, and public land for the US. Save an area to use without a signal.</li>
+                <li>Parks on the air now, and the ARES stations your group works from.</li>
                 <li>Every repeater at a shared spot, listed under "Also at this spot". Missing FM receive tones are called out.</li>
               </ul>
             </div>
@@ -121,6 +123,18 @@
                 <img src="assets/web/04-search-1-of-8-640.webp" srcset="assets/web/04-search-1-of-8-320.webp 320w, assets/web/04-search-1-of-8-640.webp 640w" sizes="250px" width="640" height="1387" alt="A repeater found by callsign, with its frequency, tone, and distance" loading="lazy">
               </a>
               <div class="cap"><h3>Search and tune hints</h3><p>Step through the matches. The app tells you what to tune to hear it. Searching doesn't retune your radio.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/50-trails-land.jpg" data-title="Trails and public land">
+                <img src="assets/web/50-trails-land-640.webp" srcset="assets/web/50-trails-land-320.webp 320w, assets/web/50-trails-land-640.webp 640w" sizes="250px" width="640" height="1387" alt="USGS topo map west of Denver with trails and public land colored by access" loading="lazy">
+              </a>
+              <div class="cap"><h3>Trails and public land</h3><p>USGS topo maps with trails and public land. Save an area and it works without a signal.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/52-ares.jpg" data-title="ARES stations">
+                <img src="assets/web/52-ares-640.webp" srcset="assets/web/52-ares-320.webp 320w, assets/web/52-ares-640.webp 640w" sizes="250px" width="640" height="1387" alt="Made-up ARES stations in Denver, with one station's details" loading="lazy">
+              </a>
+              <div class="cap"><h3>ARES stations</h3><p>Add your emergency group's stations, or import a list. Made-up stations shown.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/42-dmr.jpg" data-title="DMR repeaters">
@@ -170,6 +184,7 @@
               <h3>Trip planner</h3>
               <p>Find stations along a route with several stops, in driving order, up to 300 stations, and send them to the radio. Look for repeaters, digital repeaters, DMR, GMRS, Winlink, packet, APRS, and airports.</p>
               <ul class="ticks-list">
+                <li>Plan a hike by tapping the map. It follows trails and works without a signal once you download the area. Trail data can be wrong, so carry a map.</li>
                 <li>Add several stops, then move or remove them. Changing stops needs internet. Saved trips open offline.</li>
                 <li>Look for FM, digital, DMR, and GMRS repeaters, Winlink, packet BBSes, APRS, and airports, on 2 m, 1.25 m, and 70 cm.</li>
                 <li>Look 2 to 25 miles from the route and list up to 300 stations. If there are too many, each kind keeps a fair share.</li>
@@ -179,6 +194,12 @@
             </div>
             <div class="carousel bleed" data-carousel>
               <ul class="track" aria-label="Trip planner screenshots">
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/51-plan-hike.jpg" data-title="Plan a hike">
+                <img src="assets/web/51-plan-hike-640.webp" srcset="assets/web/51-plan-hike-320.webp 320w, assets/web/51-plan-hike-640.webp 640w" sizes="250px" width="640" height="1387" alt="A 5 mile hike planned on the map, with its climb and descent" loading="lazy">
+              </a>
+              <div class="cap"><h3>Plan a hike</h3><p>Tap points and it follows the trails, with distance and climb. No signal needed once the area is downloaded.</p></div>
+            </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/46-trip-stops.jpg" data-title="Several stops">
                 <img src="assets/web/46-trip-stops-640.webp" srcset="assets/web/46-trip-stops-320.webp 320w, assets/web/46-trip-stops-640.webp 640w" sizes="250px" width="640" height="1387" alt="Trip to Grand Junction by way of Moab, with two numbered stops and the station types to look for" loading="lazy">
@@ -227,11 +248,12 @@
           <p class="lead">Radar, airport reports, and weather balloons on the same map as your repeaters.</p>
           <ul class="ticks-list">
             <li>Animated NEXRAD radar for the US.</li>
+            <li>National Weather Service warnings and watches, while the map is open. It does not alert you when the app is closed.</li>
             <li>Airport reports (METAR) in plain words. Pick a nearby airport, or type the code of any airport worldwide.</li>
             <li>Weather balloons in the air, with height, wind, temperature, humidity, and where they should land.</li>
             <li>Weather requests by APRS when you have no internet.</li>
           </ul>
-          <p class="caution">Radar, airport reports, and SondeHub balloons need internet. Hearing a balloon with your own SDR receiver is experimental.</p>
+          <p class="caution">Radar, alerts, airport reports, and SondeHub balloons need internet. Do not rely on the app for your safety. Hearing a balloon with your own SDR receiver is experimental.</p>
         </div>
         <div class="carousel" data-carousel>
           <ul class="track" aria-label="Weather screenshots">
@@ -240,6 +262,12 @@
                 <img src="assets/web/03-weather-radar-640.webp" srcset="assets/web/03-weather-radar-320.webp 320w, assets/web/03-weather-radar-640.webp 640w" sizes="250px" width="640" height="1387" alt="Weather radar drawn over the station map" loading="lazy">
               </a>
               <div class="cap"><h3>Weather radar</h3><p>Animated US radar (NEXRAD) right on the station map. See storms moving toward your repeater, summit or campsite.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/54-weather-alerts.jpg" data-title="Weather alerts">
+                <img src="assets/web/54-weather-alerts-640.webp" srcset="assets/web/54-weather-alerts-320.webp 320w, assets/web/54-weather-alerts-640.webp 540w" sizes="250px" width="540" height="1170" alt="A winter storm warning in red and a watch in amber on the map" loading="lazy">
+              </a>
+              <div class="cap"><h3>Weather alerts</h3><p>National Weather Service warnings and watches. Tap an area to read it.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/34-airport-weather.jpg" data-title="Airport weather (METAR)">
@@ -444,6 +472,8 @@
             <li>Contact log with signal reports such as <span class="nowrap">5-5</span>, 599, or <span class="nowrap">-12</span>.</li>
             <li>ADIF export for other logging programs.</li>
             <li>Contact map showing logged contacts with lines and distances.</li>
+            <li>Activations: quick logging, a running count, and an ADIF file for pota.app. See who is on from a park now.</li>
+            <li>Nets: reminders and a check-in list.</li>
             <li>POTA parks and SOTA summits, theirs or yours. Finding a park or summit needs internet.</li>
             <li>Station data sources, refreshable, and usable offline after download.</li>
           </ul>
@@ -475,6 +505,18 @@
               <div class="cap"><h3>Log a contact</h3><p>Tap in the signals you sent and received. Type a POTA park or SOTA summit number. The app finds its name and grid square, so the contact lands in the right place.</p></div>
             </li>
             <li>
+              <a class="phone" data-zoom href="assets/screenshots/53-activation.jpg" data-title="Activate a park or summit">
+                <img src="assets/web/53-activation-640.webp" srcset="assets/web/53-activation-320.webp 320w, assets/web/53-activation-640.webp 640w" sizes="250px" width="640" height="1387" alt="Three made-up contacts logged from Chatfield State Park" loading="lazy">
+              </a>
+              <div class="cap"><h3>Activate a park or summit</h3><p>Type a callsign and log it. The app counts toward 10 for a park or 4 for a summit.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/55-nets.jpg" data-title="Nets">
+                <img src="assets/web/55-nets-640.webp" srcset="assets/web/55-nets-320.webp 320w, assets/web/55-nets-640.webp 540w" sizes="250px" width="540" height="1170" alt="A saved club net, with when it is next" loading="lazy">
+              </a>
+              <div class="cap"><h3>Nets</h3><p>See which net is next, get a reminder, and take check-ins.</p></div>
+            </li>
+            <li>
               <a class="phone" data-zoom href="assets/screenshots/27-callsign-data.jpg" data-title="Callsign data">
                 <img src="assets/web/27-callsign-data-640.webp" srcset="assets/web/27-callsign-data-320.webp 320w, assets/web/27-callsign-data-640.webp 640w" sizes="250px" width="640" height="1387" alt="Callsign data and updates" loading="lazy">
               </a>
@@ -499,7 +541,13 @@
               <a class="phone" data-zoom href="assets/screenshots/22-hf-conditions.jpg" data-title="HF conditions">
                 <img src="assets/web/22-hf-conditions-640.webp" srcset="assets/web/22-hf-conditions-320.webp 320w, assets/web/22-hf-conditions-640.webp 640w" sizes="250px" width="640" height="1387" alt="HF band conditions and space weather" loading="lazy">
               </a>
-              <div class="cap"><h3>HF conditions</h3><p>HF band ratings with SFI, Kp and X-ray. Check before you call CQ.</p></div>
+              <div class="cap"><h3>HF conditions</h3><p>HF band ratings with SFI, Kp and X-ray. The home screen widget shows them too, with your nearest repeaters.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/56-band-guide.jpg" data-title="Band guide">
+                <img src="assets/web/56-band-guide-640.webp" srcset="assets/web/56-band-guide-320.webp 320w, assets/web/56-band-guide-640.webp 540w" sizes="250px" width="540" height="1170" alt="The band guide for a General license, with each kind of transmission in its own color" loading="lazy">
+              </a>
+              <div class="cap"><h3>Band guide</h3><p>Where each US license class may transmit, and what it may send.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/mine-js8.jpg" data-title="JS8">
@@ -511,7 +559,7 @@
               <a class="phone" data-zoom href="assets/screenshots/23-offline-maps.jpg" data-title="Offline maps">
                 <img src="assets/web/23-offline-maps-640.webp" srcset="assets/web/23-offline-maps-320.webp 320w, assets/web/23-offline-maps-640.webp 640w" sizes="250px" width="640" height="1387" alt="Saved and imported offline maps" loading="lazy">
               </a>
-              <div class="cap"><h3>Offline maps</h3><p>Save map areas for no-service country. Import .mbtiles and topo maps from the free T.REX Map Server.</p></div>
+              <div class="cap"><h3>Offline maps</h3><p>Save map or USGS topo areas for no-service country. Import .mbtiles and T.REX maps too.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/26-atak.jpg" data-title="ATAK">
@@ -570,7 +618,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="install-heading">Install</h2>
-          <p>Latest release: v0.9.79, December 31, 2026.</p>
+          <p>Latest release: v0.9.80, December 31, 2026.</p>
         </div>
         <ol class="steps">
           <li>
@@ -623,6 +671,21 @@
           <p>Ham Companion for Android. Newest first.</p>
         </div>
         <ol class="releases">
+          <li>
+            <article class="release" aria-labelledby="release-0-9-80">
+              <header class="release-head">
+                <h3 id="release-0-9-80"><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/tag/v0.9.80">v0.9.80</a></h3>
+                <time datetime="2026-12-31">December 31, 2026</time>
+              </header>
+              <ul class="ticks-list">
+                <li>USGS topo maps, trails, and public land. Save an area for use without a signal.</li>
+                <li>Plan a hike by tapping the map. It follows trails, with distance and climb.</li>
+                <li>Activate a park or summit, and see who is on from a park now.</li>
+                <li>Weather warnings and watches, and ARES stations, on the map.</li>
+                <li>Net reminders and check-ins, a US band guide, and a home screen widget.</li>
+              </ul>
+            </article>
+          </li>
           <li>
             <article class="release" aria-labelledby="release-0-9-79">
               <header class="release-head">
@@ -828,6 +891,7 @@
               <li>Winlink by radio or on HF, connected packet sessions, and JS8 sending have not been confirmed on the air.</li>
               <li>In the SDR receiver tools, NOAA weather, APRS, and aircraft on 1090 MHz have been tried with one real receiver. The rest is experimental and untested.</li>
               <li>Not tried on real radios yet: a DMR call on a channel the app added; moving channels, filling a zone, or restoring a backup on the DM-32UV; and noticing that a radio is switched off. DM-32UV writing was tested one channel at a time on one radio.</li>
+              <li>Trails, hike planning, activations, nets, and the widget were checked on a simulated phone, not in the field.</li>
               <li>WXNOW weather replies need a position beacon first.</li>
             </ul>
           </div>
@@ -861,6 +925,9 @@
           <li>Map data © OpenStreetMap contributors, OpenFreeMap.</li>
           <li>Radar NEXRAD, Iowa State University (IEM).</li>
           <li>APRS2TAK, PocketPacket, PocketRepeater, and WABI by Bub's Garage (MIT), where used.</li>
+          <li>Topo maps, trails, and public land: U.S. Geological Survey, National Geospatial Program and Gap Analysis Project (PAD-US 4.1).</li>
+          <li><a href="https://github.com/abrensch/brouter">BRouter</a> (MIT), for hiking routes, with OpenStreetMap data.</li>
+          <li>Weather alerts from the US National Weather Service.</li>
           <li>Live aircraft data from <a href="https://www.adsb.lol/">adsb.lol</a>.</li>
           <li>Park names from <a href="https://pota.app/">Parks on the Air</a>, summit names from <a href="https://www.sota.org.uk/">Summits on the Air</a>.</li>
           <li>wl2k-go by LA5NTA (MIT), for Winlink.</li>
