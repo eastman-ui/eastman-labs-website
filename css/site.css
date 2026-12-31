@@ -272,6 +272,7 @@ h2 + .ticks-list { margin-top: 1rem; }
 .split { display: grid; gap: 2.25rem; }
 .split > * { min-width: 0; }
 .split .ticks-list { margin-top: 1rem; }
+.split .ticks-list + .caution { margin-top: 1.25rem; }
 .radios { width: 100%; margin: 1.75rem 0 1.5rem; border-collapse: collapse; font-size: 0.98rem; }
 .radios caption { padding-bottom: 0.5rem; text-align: left; font: 700 1.2rem/1.2 var(--display); }
 .radios th, .radios td { padding: 0.65rem 0.75rem 0.65rem 0; text-align: left; vertical-align: top; border-top: 1px solid var(--rule); }

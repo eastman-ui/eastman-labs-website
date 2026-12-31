@@ -36,10 +36,12 @@
         <ul>
           <li><a href="#map">Map</a></li>
           <li><a href="#repeaters">My repeaters</a></li>
+          <li><a href="#weather">Weather</a></li>
+          <li><a href="#tracking">Aircraft</a></li>
           <li><a href="#radio">Radio</a></li>
           <li><a href="#aprs">APRS</a></li>
           <li><a href="#winlink-packet">Winlink</a></li>
-          <li><a href="#lookup">Lookup and log</a></li>
+          <li><a href="#lookup">Log</a></li>
           <li><a href="#hf">HF</a></li>
           <li><a href="#install">Install</a></li>
           <li><a href="#releases">Releases</a></li>
@@ -86,7 +88,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="map-heading">Map</h2>
-          <p>Repeaters, GMRS, DMR, Winlink gateways, packet nodes and BBSes, APRS, airports, live aircraft, weather balloons, and drones near you.</p>
+          <p>Repeaters, GMRS, DMR, Winlink gateways, packet nodes and BBSes, APRS, and airports near you. The same map shows <a href="#weather">weather</a> and <a href="#tracking">aircraft, drones, and ships</a>.</p>
         </div>
         <div data-tabs aria-label="Map features">
           <section class="tab-panel" id="map-stations">
@@ -96,13 +98,7 @@
                 <li>Filters by service, band, and digital mode: Fusion, D-STAR, P25, NXDN, and M17.</li>
                 <li>DMR repeaters with color codes and talkgroups, and a check of whether one is on BrandMeister now.</li>
                 <li>Search by callsign, town, or frequency, with tune hints.</li>
-                <li>Weather radar from NEXRAD.</li>
-                <li>Airport ATIS, tower, and ground frequencies. AM receive only.</li>
                 <li>Every repeater at a shared spot, listed under "Also at this spot". Missing FM receive tones are called out.</li>
-                <li>Live aircraft from adsb.lol, with altitude, speed, and heading. Not for flying or keeping clear of aircraft.</li>
-                <li>Airport weather in plain words, for any airport worldwide.</li>
-                <li>Weather balloons from SondeHub, with their readings and predicted landing spot.</li>
-                <li>Nearby drones that broadcast their position, heard by the phone's own Bluetooth and Wi-Fi. Experimental, not yet tried with a real drone.</li>
               </ul>
             </div>
             <div class="carousel bleed" data-carousel>
@@ -130,42 +126,6 @@
                 <img src="assets/web/42-dmr-640.webp" srcset="assets/web/42-dmr-320.webp 320w, assets/web/42-dmr-640.webp 640w" sizes="250px" width="640" height="1387" alt="A DMR repeater with its color code, BrandMeister status, and talkgroup" loading="lazy">
               </a>
               <div class="cap"><h3>DMR repeaters</h3><p>Color code, talkgroups, and whether it is on BrandMeister right now.</p></div>
-            </li>
-            <li>
-              <a class="phone" data-zoom href="assets/screenshots/03-weather-radar.jpg" data-title="Weather radar">
-                <img src="assets/web/03-weather-radar-640.webp" srcset="assets/web/03-weather-radar-320.webp 320w, assets/web/03-weather-radar-640.webp 640w" sizes="250px" width="640" height="1387" alt="Weather radar drawn over the station map" loading="lazy">
-              </a>
-              <div class="cap"><h3>Weather radar</h3><p>Live NEXRAD radar right on the station map. See storms moving toward your repeater, summit or campsite.</p></div>
-            </li>
-            <li>
-              <a class="phone" data-zoom href="assets/screenshots/41-aircraft.jpg" data-title="Live aircraft">
-                <img src="assets/web/41-aircraft-640.webp" srcset="assets/web/41-aircraft-320.webp 320w, assets/web/41-aircraft-640.webp 640w" sizes="250px" width="640" height="1387" alt="Aircraft over Denver, with one flight's type, height, speed, and distance" loading="lazy">
-              </a>
-              <div class="cap"><h3>Live aircraft</h3><p>Flights overhead from adsb.lol, or from your own SDR receiver. Not for flying.</p></div>
-            </li>
-            <li>
-              <a class="phone" data-zoom href="assets/screenshots/29-airport-frequencies.jpg" data-title="Airport frequencies">
-                <img src="assets/web/29-airport-frequencies-640.webp" srcset="assets/web/29-airport-frequencies-320.webp 320w, assets/web/29-airport-frequencies-640.webp 640w" sizes="250px" width="640" height="1387" alt="Airport frequencies for ATIS, tower, and ground" loading="lazy">
-              </a>
-              <div class="cap"><h3>Airport frequencies</h3><p>For nearby airports. One tap sends a frequency to the radio as a channel.</p></div>
-            </li>
-            <li>
-              <a class="phone" data-zoom href="assets/screenshots/34-airport-weather.jpg" data-title="Airport weather">
-                <img src="assets/web/34-airport-weather-640.webp" srcset="assets/web/34-airport-weather-320.webp 320w, assets/web/34-airport-weather-640.webp 640w" sizes="250px" width="640" height="1387" alt="Airport weather report explained in plain words" loading="lazy">
-              </a>
-              <div class="cap"><h3>Airport weather</h3><p>The newest report (METAR) in plain words. Pick a nearby airport or type a code.</p></div>
-            </li>
-            <li>
-              <a class="phone" data-zoom href="assets/screenshots/45-balloon.jpg" data-title="Weather balloons">
-                <img src="assets/web/45-balloon-640.webp" srcset="assets/web/45-balloon-320.webp 320w, assets/web/45-balloon-640.webp 640w" sizes="250px" width="640" height="1387" alt="A weather balloon on the map with its height, readings, and predicted landing" loading="lazy">
-              </a>
-              <div class="cap"><h3>Weather balloons</h3><p>Balloons in the air now, from SondeHub, with height, readings, and where they should land.</p></div>
-            </li>
-            <li>
-              <a class="phone" data-zoom href="assets/screenshots/33-drones.jpg" data-title="Drones">
-                <img src="assets/web/33-drones-640.webp" srcset="assets/web/33-drones-320.webp 320w, assets/web/33-drones-640.webp 640w" sizes="250px" width="640" height="1387" alt="Two pretend drones on a map of Denver, with height, speed, and distance" loading="lazy">
-              </a>
-              <div class="cap"><h3>Drones</h3><p>Height, speed, distance, and where the pilot is. Experimental. Pretend drones shown.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/36-eastman-labs-theme.jpg" data-title="Themes">
@@ -243,6 +203,88 @@
             <img src="assets/web/25-my-repeaters-640.webp" srcset="assets/web/25-my-repeaters-320.webp 320w, assets/web/25-my-repeaters-640.webp 640w" sizes="250px" width="640" height="1387" alt="My repeaters screen: take a photo, use a photo or screenshot, type it in, or import a list" loading="lazy">
           </a>
         </section>
+      </div>
+    </section>
+
+    <section class="band solid" id="weather" aria-labelledby="weather-heading">
+      <div class="wrap split split-flip">
+        <div class="split-text">
+          <h2 id="weather-heading">Weather</h2>
+          <p class="lead">Radar, airport reports, and weather balloons on the same map as your repeaters.</p>
+          <ul class="ticks-list">
+            <li>Animated NEXRAD radar for the US.</li>
+            <li>Airport reports (METAR) in plain words. Pick a nearby airport, or type the code of any airport worldwide.</li>
+            <li>Weather balloons in the air, with height, wind, temperature, humidity, and where they should land.</li>
+            <li>Weather requests by APRS when you have no internet.</li>
+          </ul>
+          <p class="caution">Radar, airport reports, and SondeHub balloons need internet. Hearing a balloon with your own SDR receiver is experimental.</p>
+        </div>
+        <div class="carousel" data-carousel>
+          <ul class="track" aria-label="Weather screenshots">
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/03-weather-radar.jpg" data-title="Weather radar">
+                <img src="assets/web/03-weather-radar-640.webp" srcset="assets/web/03-weather-radar-320.webp 320w, assets/web/03-weather-radar-640.webp 640w" sizes="250px" width="640" height="1387" alt="Weather radar drawn over the station map" loading="lazy">
+              </a>
+              <div class="cap"><h3>Weather radar</h3><p>Animated US radar (NEXRAD) right on the station map. See storms moving toward your repeater, summit or campsite.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/34-airport-weather.jpg" data-title="Airport weather (METAR)">
+                <img src="assets/web/34-airport-weather-640.webp" srcset="assets/web/34-airport-weather-320.webp 320w, assets/web/34-airport-weather-640.webp 640w" sizes="250px" width="640" height="1387" alt="Airport weather report explained in plain words" loading="lazy">
+              </a>
+              <div class="cap"><h3>Airport weather (METAR)</h3><p>The newest report (METAR) in plain words. Pick a nearby airport or type a code.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/45-balloon.jpg" data-title="Weather balloons">
+                <img src="assets/web/45-balloon-640.webp" srcset="assets/web/45-balloon-320.webp 320w, assets/web/45-balloon-640.webp 640w" sizes="250px" width="640" height="1387" alt="A weather balloon on the map with its height, readings, and predicted landing" loading="lazy">
+              </a>
+              <div class="cap"><h3>Weather balloons</h3><p>Balloons in the air now, from SondeHub, with height, readings, and where they should land.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="tracking" aria-labelledby="tracking-heading">
+      <div class="wrap split">
+        <div class="split-text">
+          <h2 id="tracking-heading">Aircraft, drones, and ships</h2>
+          <p class="lead">See what is moving around you. Tap one for its details.</p>
+          <ul class="ticks-list">
+            <li>Aircraft from adsb.lol, or heard with your own <a href="#sdr">SDR receiver</a> and no internet.</li>
+            <li>Airport ATIS, tower, and ground frequencies. AM receive only.</li>
+            <li>Drones that broadcast their position, heard by the phone's own Bluetooth and Wi-Fi. No extra receiver.</li>
+            <li>Ships and boats at 162 MHz (AIS), with an SDR receiver near the water.</li>
+          </ul>
+          <p class="caution">Not for flying or navigation, or for keeping clear of anything. Some aircraft, drones, and ships never show. Drones and ships are experimental and tried only with simulated signals.</p>
+        </div>
+        <div class="carousel" data-carousel>
+          <ul class="track" aria-label="Aircraft, drones, and ships screenshots">
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/41-aircraft.jpg" data-title="Live aircraft">
+                <img src="assets/web/41-aircraft-640.webp" srcset="assets/web/41-aircraft-320.webp 320w, assets/web/41-aircraft-640.webp 640w" sizes="250px" width="640" height="1387" alt="Aircraft over Denver, with one flight's type, height, speed, and distance" loading="lazy">
+              </a>
+              <div class="cap"><h3>Live aircraft</h3><p>Flights overhead from adsb.lol, or from your own SDR receiver. Not for flying.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/29-airport-frequencies.jpg" data-title="Airport frequencies">
+                <img src="assets/web/29-airport-frequencies-640.webp" srcset="assets/web/29-airport-frequencies-320.webp 320w, assets/web/29-airport-frequencies-640.webp 640w" sizes="250px" width="640" height="1387" alt="Airport frequencies for ATIS, tower, and ground" loading="lazy">
+              </a>
+              <div class="cap"><h3>Airport frequencies</h3><p>For nearby airports. One tap sends a frequency to the radio as a channel.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/33-drones.jpg" data-title="Drones">
+                <img src="assets/web/33-drones-640.webp" srcset="assets/web/33-drones-320.webp 320w, assets/web/33-drones-640.webp 640w" sizes="250px" width="640" height="1387" alt="Two pretend drones on a map of Denver, with height, speed, and distance" loading="lazy">
+              </a>
+              <div class="cap"><h3>Drones</h3><p>Height, speed, distance, and where the pilot is. Experimental. Pretend drones shown.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/37-ships.jpg" data-title="Ships">
+                <img src="assets/web/37-ships-640.webp" srcset="assets/web/37-ships-320.webp 320w, assets/web/37-ships-640.webp 640w" sizes="250px" width="640" height="1387" alt="Made-up ships on San Francisco Bay, with one ship's type, length, and destination" loading="lazy">
+              </a>
+              <div class="cap"><h3>Ships</h3><p>Ships and boats near the water, heard at 162 MHz. Made-up ships shown.</p></div>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -484,12 +526,6 @@
                 <img src="assets/web/44-sstv-640.webp" srcset="assets/web/44-sstv-320.webp 320w, assets/web/44-sstv-640.webp 640w" sizes="250px" width="640" height="1387" alt="A test picture coming in line by line on the receiver page" loading="lazy">
               </a>
               <div class="cap"><h3>SSTV pictures</h3><p>Pictures sent by radio, drawn as they arrive. Experimental. Simulated signal shown.</p></div>
-            </li>
-            <li>
-              <a class="phone" data-zoom href="assets/screenshots/37-ships.jpg" data-title="Ships">
-                <img src="assets/web/37-ships-640.webp" srcset="assets/web/37-ships-320.webp 320w, assets/web/37-ships-640.webp 540w" sizes="250px" width="540" height="1102" alt="Made-up ships on a map of San Francisco Bay" loading="lazy">
-              </a>
-              <div class="cap"><h3>Ships</h3><p>Ships and boats near the water, heard at 162 MHz. Made-up ships shown.</p></div>
             </li>
           </ul>
         </section>
