@@ -66,7 +66,7 @@
               <a class="btn" href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">View on GitHub</a>
             </p>
             <dl class="specs">
-              <div><dt>Latest release</dt><dd>v0.9.81, December 31, 2026</dd></div>
+              <div><dt>Latest release</dt><dd>v0.9.82, January 1, 2027</dd></div>
               <div><dt>Runs on</dt><dd>Android 13 or newer, 64-bit ARM</dd></div>
             </dl>
             <p class="small">Have a version before 0.9.67? <a href="#install">Uninstall it first if you install by hand</a>. Obtainium does not need an uninstall.</p>
@@ -432,6 +432,7 @@
           <h2 id="winlink-heading">Winlink and packet</h2>
           <ul class="ticks-list">
             <li>Winlink email by radio through a nearby gateway, or by internet.</li>
+            <li>Weather by Winlink: forecasts, radar, and satellite pictures.</li>
             <li>Packet terminal for nodes and BBSes.</li>
             <li>AX.25 connected mode over Bluetooth KISS.</li>
           </ul>
@@ -450,10 +451,28 @@
               <div class="cap"><h3>Winlink message</h3><p>Full message view with Reply and APRS message options. Net check-ins from the field, no laptop.</p></div>
             </li>
             <li>
+              <a class="phone" data-zoom href="assets/screenshots/57-winlink-weather.jpg" data-title="Request weather">
+                <img src="assets/web/57-winlink-weather-640.webp" srcset="assets/web/57-winlink-weather-320.webp 320w, assets/web/57-winlink-weather-640.webp 640w" sizes="250px" width="640" height="1387" alt="Request weather page near Denver with the forecast picked" loading="lazy">
+              </a>
+              <div class="cap"><h3>Request weather</h3><p>Forecast, radar, and satellite for where you are, or another place. Each shows how long it takes by radio. Tried over the internet so far.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/58-winlink-forecast.jpg" data-title="Forecast by Winlink">
+                <img src="assets/web/58-winlink-forecast-640.webp" srcset="assets/web/58-winlink-forecast-320.webp 320w, assets/web/58-winlink-forecast-640.webp 640w" sizes="250px" width="640" height="1387" alt="A 7-day forecast received by Winlink, shown day by day" loading="lazy">
+              </a>
+              <div class="cap"><h3>Forecast by Winlink</h3><p>The reply opens as a day-by-day card, with any warnings on top.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/59-winlink-radar.jpg" data-title="Radar by Winlink">
+                <img src="assets/web/59-winlink-radar-640.webp" srcset="assets/web/59-winlink-radar-320.webp 320w, assets/web/59-winlink-radar-640.webp 640w" sizes="250px" width="640" height="1387" alt="A radar picture received by Winlink with a red dot on Denver" loading="lazy">
+              </a>
+              <div class="cap"><h3>Radar by Winlink</h3><p>A red dot marks where you are. Pick any of 136 US radars or 11 satellite regions.</p></div>
+            </li>
+            <li>
               <a class="phone" data-zoom href="assets/screenshots/19-packet-terminal.jpg" data-title="Packet terminal">
                 <img src="assets/web/19-packet-terminal-640.webp" srcset="assets/web/19-packet-terminal-320.webp 320w, assets/web/19-packet-terminal-640.webp 640w" sizes="250px" width="640" height="1387" alt="Packet terminal ready to connect" loading="lazy">
               </a>
-              <div class="cap"><h3>Packet terminal</h3><p>Connect to VHF nodes and BBSes over Bluetooth KISS (UV-Pro). Saved routes, session view, type-and-send terminal.</p></div>
+              <div class="cap"><h3>Packet terminal</h3><p>Connect to VHF nodes and BBSes over Bluetooth, and tune the radio from the app. Saved routes, session view, type-and-send terminal.</p></div>
             </li>
             </ul>
           </div>
@@ -618,7 +637,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="install-heading">Install</h2>
-          <p>Latest release: v0.9.81, December 31, 2026.</p>
+          <p>Latest release: v0.9.82, January 1, 2027.</p>
         </div>
         <ol class="steps">
           <li>
@@ -671,6 +690,19 @@
           <p>Ham Companion for Android. Newest first.</p>
         </div>
         <ol class="releases">
+          <li>
+            <article class="release" aria-labelledby="release-0-9-82">
+              <header class="release-head">
+                <h3 id="release-0-9-82"><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/tag/v0.9.82">v0.9.82</a></h3>
+                <time datetime="2027-01-01">January 1, 2027</time>
+              </header>
+              <ul class="ticks-list">
+                <li>Request weather by Winlink: forecasts, radar, and satellite pictures, with your position marked. Tried over the internet, not yet by radio.</li>
+                <li>Tune the radio from the packet terminal and Winlink. Checked on a UV-5R Mini without transmitting.</li>
+                <li>Type in a Winlink station, and delete messages from the inbox.</li>
+              </ul>
+            </article>
+          </li>
           <li>
             <article class="release" aria-labelledby="release-0-9-81">
               <header class="release-head">
@@ -905,6 +937,7 @@
               <li>In the SDR receiver tools, NOAA weather, APRS, and aircraft on 1090 MHz have been tried with one real receiver. The rest is experimental and untested.</li>
               <li>Not tried on real radios yet: a DMR call on a channel the app added; moving channels, filling a zone, or restoring a backup on the DM-32UV; and noticing that a radio is switched off. DM-32UV writing was tested one channel at a time on one radio.</li>
               <li>Trails, hike planning, activations, nets, and the widget were checked on a simulated phone, not in the field.</li>
+              <li>Weather by Winlink works over the internet, and hasn't been tried by radio. Tuning from the app was checked on a UV-5R Mini without transmitting.</li>
               <li>WXNOW weather replies need a position beacon first.</li>
             </ul>
           </div>
