@@ -66,7 +66,7 @@
               <a class="btn" href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs">View on GitHub</a>
             </p>
             <dl class="specs">
-              <div><dt>Latest release</dt><dd>v0.9.82, January 1, 2027</dd></div>
+              <div><dt>Latest release</dt><dd>v0.9.83, January 1, 2027</dd></div>
               <div><dt>Runs on</dt><dd>Android 13 or newer, 64-bit ARM</dd></div>
             </dl>
             <p class="small">Have a version before 0.9.67? <a href="#install">Uninstall it first if you install by hand</a>. Obtainium does not need an uninstall.</p>
@@ -417,7 +417,7 @@
               <a class="phone" data-zoom href="assets/screenshots/14-aprs-send.jpg" data-title="Send a message">
                 <img src="assets/web/14-aprs-send-640.webp" srcset="assets/web/14-aprs-send-320.webp 320w, assets/web/14-aprs-send-640.webp 640w" sizes="250px" width="640" height="1387" alt="The APRS send page with Winlink email waiting to go" loading="lazy">
               </a>
-              <div class="cap"><h3>Send a message</h3><p>The digipeater hint shows the nearest digi your radio has heard. Text a phone by SMS gateway, aliases supported. Winlink by APRS: log in, list, read, reply, and send email waiting in your outbox (not yet tried with the real server).</p></div>
+              <div class="cap"><h3>Send a message</h3><p>The digipeater hint shows the nearest digi your radio has heard. Text a phone by SMS gateway, aliases supported. Winlink by APRS: log in, list, read, reply, and send email waiting in your outbox. Sending works over the internet, and hasn't been tried by radio.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/28-aprs-settings.jpg" data-title="APRS settings">
@@ -432,7 +432,7 @@
           <h2 id="winlink-heading">Winlink and packet</h2>
           <ul class="ticks-list">
             <li>Winlink email by radio through a nearby gateway, or by internet.</li>
-            <li>Weather by Winlink: forecasts, radar, and satellite pictures.</li>
+            <li>Weather by Winlink: forecasts, radar, satellite pictures, and sea and hurricane charts.</li>
             <li>Packet terminal for nodes and BBSes.</li>
             <li>AX.25 connected mode over Bluetooth KISS.</li>
           </ul>
@@ -467,6 +467,18 @@
                 <img src="assets/web/59-winlink-radar-640.webp" srcset="assets/web/59-winlink-radar-320.webp 320w, assets/web/59-winlink-radar-640.webp 640w" sizes="250px" width="640" height="1387" alt="A radar picture received by Winlink with a red dot on Denver" loading="lazy">
               </a>
               <div class="cap"><h3>Radar by Winlink</h3><p>A red dot marks where you are. Pick any of 136 US radars or 11 satellite regions.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/60-winlink-americas.jpg" data-title="Satellite by Winlink">
+                <img src="assets/web/60-winlink-americas-640.webp" srcset="assets/web/60-winlink-americas-320.webp 320w, assets/web/60-winlink-americas-640.webp 640w" sizes="250px" width="640" height="1387" alt="A satellite picture of the Americas received by Winlink with a red dot on Denver" loading="lazy">
+              </a>
+              <div class="cap"><h3>Satellite by Winlink</h3><p>Satellite views from Alaska to Australia, some in infrared for use at night.</p></div>
+            </li>
+            <li>
+              <a class="phone" data-zoom href="assets/screenshots/61-winlink-chart.jpg" data-title="Sea charts">
+                <img src="assets/web/61-winlink-chart-640.webp" srcset="assets/web/61-winlink-chart-320.webp 320w, assets/web/61-winlink-chart-640.webp 640w" sizes="250px" width="640" height="1387" alt="A weather chart of fronts filling the screen with a red dot on Denver" loading="lazy">
+              </a>
+              <div class="cap"><h3>Sea charts</h3><p>Fronts, wind, and waves, up to 96 hours ahead. Tap to fill the screen, pinch to zoom, and turn it sideways.</p></div>
             </li>
             <li>
               <a class="phone" data-zoom href="assets/screenshots/19-packet-terminal.jpg" data-title="Packet terminal">
@@ -637,7 +649,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="install-heading">Install</h2>
-          <p>Latest release: v0.9.82, January 1, 2027.</p>
+          <p>Latest release: v0.9.83, January 1, 2027.</p>
         </div>
         <ol class="steps">
           <li>
@@ -690,6 +702,19 @@
           <p>Ham Companion for Android. Newest first.</p>
         </div>
         <ol class="releases">
+          <li>
+            <article class="release" aria-labelledby="release-0-9-83">
+              <header class="release-head">
+                <h3 id="release-0-9-83"><a href="https://github.com/eastman-ui/Ham-Companion-Eastman-Labs/releases/tag/v0.9.83">v0.9.83</a></h3>
+                <time datetime="2027-01-01">January 1, 2027</time>
+              </header>
+              <ul class="ticks-list">
+                <li>70 more weather pictures by Winlink: satellite views, sea charts, and hurricane charts. Tried over the internet, not yet by radio.</li>
+                <li>Received pictures open full screen, with pinch to zoom, and sideways when they are wide.</li>
+                <li>Fixed sending Winlink email by APRS. Tried over the internet, not yet by radio.</li>
+              </ul>
+            </article>
+          </li>
           <li>
             <article class="release" aria-labelledby="release-0-9-82">
               <header class="release-head">
